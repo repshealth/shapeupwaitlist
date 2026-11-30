@@ -778,6 +778,14 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
 @media (prefers-reduced-motion:reduce){.bf-trial{transition:none}.bf-trial-badge{animation:none}}
 
 /* free trial page */
+.bf-toast{display:none!important}
+.tr-checkout .bf-plans{grid-template-columns:minmax(0,480px)!important;justify-content:center}
+.tr-checkout .bf-plan--main .price b{font-size:clamp(48px,6vw,64px)}
+.tr-checkout .lede{font-size:16px}
+.tr-checkout .bf-big{font-size:clamp(40px,11vw,104px)}
+.tr-checkout .bf-big strong{white-space:nowrap}
+.tr-checkout .bf-plan--main .price span{font-size:20px;font-weight:600}
+.tr-sec{padding-top:70px}
 .bf-burst--trial b{font-size:40px}
 .tr-sec{background:linear-gradient(180deg,#fff 0%,#EAF4FE 14%,#EAF4FE 86%,#fff 100%);padding:80px 0 90px}
 .tr-head{text-align:center;max-width:640px;margin:0 auto 40px}
@@ -811,9 +819,7 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
   <nav class="su-nav" aria-label="Main">
     <a href="#top" class="su-logo"><img src="images/img-01.webp" alt="Shape Up"></a>
     <ul>
-      <li><a href="#trial">What's Inside</a></li>
-      <li><a href="#results">Results</a></li>
-      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#inside">What you get</a></li>
     </ul>
     <div class="su-nav-right">
       <a class="su-login" href="https://join.shapeupwithgabby.co.uk/auth/login">Login</a>
@@ -822,7 +828,7 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
     </div>
   </nav>
   <div class="su-mobile-menu" id="suMenu">
-    <a href="#trial">What's Inside</a><a href="#results">Results</a><a href="#trial">Pricing</a><a href="#trial">Programmes</a><a href="#faq">FAQ</a><a href="https://join.shapeupwithgabby.co.uk/auth/login">Login</a>
+    <a href="#inside">What's Inside</a><a href="#results">Results</a><a href="#checkout">Pricing</a><a href="#inside">Programmes</a><a href="#faq">FAQ</a><a href="https://join.shapeupwithgabby.co.uk/auth/login">Login</a>
   </div>
 </header>
 
@@ -831,12 +837,12 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
   <div class="bf-photo-bg"><picture><source media="(max-width:640px)" srcset="images/bf-hero-studio-tall.webp"><img src="images/bf-hero-studio-wide.webp" alt="Gabby sitting on a box in a blue Shape Up set" fetchpriority="high"></picture></div>
   <div class="su-wrap su-hero-grid">
     <div>
-      <a class="bf-pill" href="#trial"><span class="dot" aria-hidden="true"></span><b>Black Friday</b> Last chance</a>
+      <a class="bf-pill" href="#checkout"><span class="dot" aria-hidden="true"></span><b>Black Friday</b> Last chance</a>
       <h1>Already thinking<br><span class="bf-hl">about it?</span></h1>
       <p class="lead">Don't let Black Friday pass you by. Try Shape Up free for 7 days: every programme, meal plan and challenge, with 12,400 women training alongside you.</p>
       <div class="su-hero-ctas">
         <a class="su-btn su-btn--blue bf-shine" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start my free trial</a>
-        <a class="su-btn su-btn--outline" href="#trial">See what's inside <span aria-hidden="true">↓</span></a>
+        <a class="su-btn su-btn--outline" href="#inside">See what you get <span aria-hidden="true">↓</span></a>
       </div>
       <div class="su-hero-note">Black Friday ends at midnight tonight</div>
     </div>
@@ -856,170 +862,54 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
 </section>
 
 <!-- ===== PRICING (Black Friday) ===== -->
-<section class="tr-sec" id="trial">
+<section class="bf-pricing tr-checkout" id="checkout">
   <div class="su-wrap">
-    <div class="tr-head">
-      <p class="bf-excl">Your free week</p>
-      <h2 class="su-h2">Everything, free<strong>for 7 days</strong></h2>
-      <p>No cut-down version. You get the full app, exactly what members get, so you can see for yourself before you decide.</p>
-    </div>
-    <div class="tr-grid">
-      <article><span class="ic" aria-hidden="true">💪</span><h3>Training that progresses</h3><p>Gym and home plans, 3 to 5 days a week, with suggested weights based on what you lifted last week.</p></article>
-      <article><span class="ic" aria-hidden="true">🥗</span><h3>Custom meal plans &amp; recipes</h3><p>Meal plans built around your targets, plus Gabby's recipes and a shopping list that writes itself.</p></article>
-      <article><span class="ic" aria-hidden="true">📱</span><h3>Food &amp; macro tracking</h3><p>Log meals and scan barcodes in the same app you train in. No second tracking app.</p></article>
-      <article><span class="ic" aria-hidden="true">🔥</span><h3>Every programme &amp; challenge</h3><p>Island Body V2, Strength Is Power, Shred in 28 and the rest, all included.</p></article>
-      <article><span class="ic" aria-hidden="true">🌙</span><h3>Cycle &amp; habit tracking</h3><p>Track your cycle, water and habits, and adjust how you train to how you feel.</p></article>
-      <article><span class="ic" aria-hidden="true">👯‍♀️</span><h3>A community that shows up</h3><p>Thousands of women doing it alongside you, plus the weekly live with Gabby.</p></article>
-    </div>
-    <div class="tr-steps">
-      <div><b>1</b><h3>Start your free trial</h3><p>Takes about a minute.</p></div>
-      <div><b>2</b><h3>Download the app</h3><p>Pick your plan, your days and gym or home.</p></div>
-      <div><b>3</b><h3>Train with Gabby for a week</h3><p>Then decide if Shape Up is for you.</p></div>
-    </div>
-    <div class="tr-cta">
-      <div class="bf-timer" data-cd role="timer" aria-label="Time left this Black Friday">
-  <div><b class="d">00</b><span>Days</span></div><i>:</i>
-  <div><b class="h">00</b><span>Hours</span></div><i>:</i>
-  <div><b class="m">00</b><span>Mins</span></div><i>:</i>
-  <div><b class="s">00</b><span>Secs</span></div>
-</div>
-      <a class="su-btn bf-shine" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start my free trial</a>
-      <small>Full details are shown at checkout before you start.</small>
-    </div>
-  </div>
-</section>
-<section class="su-results" id="results">
-  <div class="su-wrap">
-    <div class="su-head-row">
-      <div>
-        <p class="su-eyebrow">Results</p>
-        <h2 class="su-h2">Real women,<strong>real results</strong></h2>
-      </div>
-      <p class="su-intro" style="max-width:270px">Women supporting women, and it shows. Every woman here trained the same plans you'd start on Monday. Different goals, different starting points, same app.</p>
-    </div>
-    <article class="su-story">
-      <div class="ph"><img src="images/img-25.webp" alt="Beth's before and after, side view, four weeks apart"><span class="lbl b">Before</span><span class="lbl a">After</span></div>
-      <div class="txt">
-        <span class="stars" aria-label="5 stars">★★★★★</span>
-        <h3>Beth, 4 weeks in</h3>
-        <div class="stats">
-          <div><b>1.5kg</b><span>down</span></div>
-          <div><b>4.5cm</b><span>off her waist</span></div>
-          <div><b>4</b><span>weeks of hard work</span></div>
-        </div>
-        <blockquote>“My mindset again is feeling good and positive about the gym and I've really enjoyed the set of exercises as I feel they've allowed me to push myself.”</blockquote>
-        <p class="extra">“This group really have made things much easier to stick to and push through all the challenges that crop up!”</p>
-        <cite>Beth · Shape Up member</cite>
-      </div>
-    </article>
-  </div>
-  <div class="su-wrap su-tf-head">
-    <h3 class="su-videos-h">More member transformations</h3>
-    <div class="su-arrows">
-      <button class="su-arrow su-tf-arrow" data-dir="-1" aria-label="Previous transformations">‹</button>
-      <button class="su-arrow su-tf-arrow" data-dir="1" aria-label="Next transformations">›</button>
-    </div>
-  </div>
-  <div class="su-tf-track" id="suTfTrack" tabindex="0" aria-label="Member before and after photos">
-    <figure class="su-tf"><img src="images/img-26.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/img-27.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/img-28.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/img-31.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s02.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/img-34.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/img-35.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s03.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/img-37.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s04.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n02.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s05.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n04.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n05.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s06.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n06.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n07.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s07.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n09.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s08.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n10.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n11.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s09.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n12.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-n14.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s11.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s12.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-    <figure class="su-tf"><img src="images/tf-s13.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
-  </div>
-  <div class="su-wrap">
-    <div class="su-reviews">
-      <figure class="su-review" style="margin:0"><span class="stars">★★★★★</span><blockquote>“The strongest I've ever been, the healthiest I've ever been and the most confident I've ever been. I don't dread Mondays now.”</blockquote><cite>Emily R · member 14 months</cite></figure>
-      <figure class="su-review" style="margin:0"><span class="stars">★★★★★</span><blockquote>“Total beginner, terrified of the weights section. Six weeks in I was squatting with a barbell. The demo videos did that.”</blockquote><cite>Jodie M · member 6 months</cite></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ===== MEET GABBY ===== -->
-<section class="su-gabby">
-  <div class="su-wrap su-gabby-grid">
-    <div class="su-gabby-ph">
-      <img src="images/img-24.webp" alt="Gabby, Level 3 personal trainer and nutrition coach">
-    </div>
-    <div>
-      <p class="su-eyebrow">Meet Gabby</p>
-      <h2 class="su-h2">I built this for<strong>women like me</strong></h2>
-      <p>I spent years training the way the internet told me to, hating it, and starting again every January. What changed it was a plan that progressed, food I didn't have to think about twice, and women around me who got it.</p>
-      <p>Shape Up is that, in an app. I write every plan, I'm in the community every day, and I go live every week. No guilt, no starting over after a weekend. Just training that adds up.</p>
-      <div class="su-creds">
-        <div><span class="ic" aria-hidden="true">🏆</span><b>Top</b><span>Qualified personal trainer &amp; nutrition coach</span></div>
-        <div><span class="ic" aria-hidden="true">✨</span><b>6 yrs</b><span>Coaching women in person and online</span></div>
-        <div><span class="ic" aria-hidden="true">👥</span><b>12,400</b><span>Women trained through Shape Up</span></div>
-      </div>
-      <a class="su-insta" href="https://www.instagram.com/gabbydawnallen/?hl=en" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== FAQ ===== -->
-<section class="su-faq" id="faq">
-  <div class="su-wrap su-faq-grid">
-    <div class="su-faq-side">
-      <p class="su-eyebrow">FAQ</p>
-      <h2 class="su-h2">Everything<strong>you'd ask</strong></h2>
-      <p>Still unsure? Email <a href="mailto:support@shapeupwithgabby.co.uk">support@shapeupwithgabby.co.uk</a> and you'll hear back within a day.</p>
-      <a class="su-btn su-btn--yellow" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start my free trial</a>
-      <small>7 days free · Black Friday ends at midnight</small>
-    </div>
-    <div>
-      <details open><summary><span class="n">01</span>How does the free trial work?<span class="t">+</span></summary><p>You get full access to the Shape Up app for 7 days: every programme, meal plan, challenge and tracker. Nothing is held back. You'll see the full details at checkout before you start.</p></details>
-      <details><summary><span class="n">02</span>What do I get during the trial?<span class="t">+</span></summary><p>Everything: all gym and home training plans, every class, custom meal plans and recipes, the barcode scanner, calorie and macro tracking, habit and cycle trackers, the member community and the weekly live with Gabby.</p></details>
-      <details><summary><span class="n">03</span>Can I cancel whenever I want?<span class="t">+</span></summary><p>Yes. You can cancel in two taps inside the app, with no email or phone call needed.</p></details>
-      <details><summary><span class="n">04</span>I'm a complete beginner. Is this for me?<span class="t">+</span></summary><p>Yes. Every exercise has a demo video, sessions start from 20 minutes, and your suggested weights are based on what you actually lifted last week.</p></details>
-      <details><summary><span class="n">05</span>Do I need a gym membership?<span class="t">+</span></summary><p>No. Every plan comes with gym and home options, so you can train wherever suits you.</p></details>
-      <details><summary><span class="n">06</span>How much time do I need each week?<span class="t">+</span></summary><p>Plans run 3 to 5 days a week, with sessions from 20 minutes.</p></details>
-      <details><summary><span class="n">07</span>Will the plans work around my cycle?<span class="t">+</span></summary><p>Yes. Shape Up has a built-in cycle tracker, so you can log your cycle right alongside your workouts, habits and nutrition. On lower energy days you can lighten the weights, swap to a home session or pick a gentler class, then push harder on the days you feel strong.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ===== LEAD MAGNET ===== -->
-<svg class="su-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:-1px"><path d="M0 40 C 300 -5, 700 0, 1050 45 S 1440 20, 1440 20 L1440 70 L0 70 Z" fill="#62BAF5"/></svg>
-<section class="su-lead bf-final">
-  <div class="su-wrap">
-    <p class="su-eyebrow">Black Friday ends at midnight</p>
-    <h2 class="su-h2">Don't miss out<strong>this Black Friday</strong></h2>
-    <p>If you've been thinking about it, this is your sign. Try Shape Up free for 7 days and see how it feels.</p>
+    <p class="bf-excl">Black Friday</p>
+    <h2 class="bf-big">Try it free<br><strong>for 7 days</strong></h2>
+    <p class="lede">Already thinking about it? Don't miss out this Black Friday.</p>
     <div class="bf-timer" data-cd role="timer" aria-label="Time left this Black Friday">
   <div><b class="d">00</b><span>Days</span></div><i>:</i>
   <div><b class="h">00</b><span>Hours</span></div><i>:</i>
   <div><b class="m">00</b><span>Mins</span></div><i>:</i>
   <div><b class="s">00</b><span>Secs</span></div>
 </div>
-    <div><a class="su-btn" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start my free trial</a></div>
+    <div class="bf-plans">
+      <article class="bf-plan bf-plan--main">
+        <span class="bf-ribbon-wrap" aria-hidden="true"><span class="bf-ribbon">Black Friday</span></span>
+        <span class="flag">Free trial</span>
+        <h3>Shape Up Membership</h3>
+        <div class="price"><b>7 days</b><span>free</span></div>
+        <span class="save">Full access, nothing held back</span>
+        <ul>
+          <li>Every Shape Up programme, including Island Body V2 and Strength Is Power</li>
+          <li>Custom workouts from Gabby &amp; the Shape Up team</li>
+          <li>Custom meal plans, recipes, barcode scanner and calorie tracking</li>
+          <li>Cycle and habit tracking, plus the community</li>
+          <li>Access to all of Gabby's new programmes &amp; challenges</li>
+        </ul>
+        <a class="su-btn bf-shine" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start my free trial</a>
+        <small>Full details are shown at checkout before you start.</small>
+      </article>
+    </div>
   </div>
 </section>
-
-<!-- ===== FOOTER ===== -->
-<svg class="su-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="background:#62BAF5;margin-bottom:-1px"><path d="M0 40 C 400 0, 900 10, 1440 30 L1440 70 L0 70 Z" fill="#FDE08D"/></svg>
+<section class="tr-sec" id="inside">
+  <div class="su-wrap">
+    <div class="tr-head">
+      <p class="su-eyebrow">What you get</p>
+      <h2 class="su-h2">Everything members get,<strong>free for 7 days</strong></h2>
+    </div>
+    <div class="tr-grid">
+      <article><span class="ic" aria-hidden="true">💪</span><h3>Training that progresses</h3><p>Gym and home plans, 3 to 5 days a week, with suggested weights based on what you lifted last week.</p></article>
+      <article><span class="ic" aria-hidden="true">🥗</span><h3>Custom meal plans &amp; recipes</h3><p>Meal plans built around your targets, plus Gabby's recipes and a shopping list.</p></article>
+      <article><span class="ic" aria-hidden="true">📱</span><h3>Food &amp; macro tracking</h3><p>Log meals and scan barcodes in the same app you train in.</p></article>
+      <article><span class="ic" aria-hidden="true">🔥</span><h3>Every programme &amp; challenge</h3><p>Island Body V2, Strength Is Power, Shred in 28 and the rest, all included.</p></article>
+      <article><span class="ic" aria-hidden="true">🌙</span><h3>Cycle &amp; habit tracking</h3><p>Track your cycle, water and habits, and adjust how you train to how you feel.</p></article>
+      <article><span class="ic" aria-hidden="true">👯‍♀️</span><h3>A community that shows up</h3><p>Thousands of women doing it alongside you, plus the weekly live with Gabby.</p></article>
+    </div>
+    <div class="tr-cta"><a class="su-btn bf-shine" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start my free trial</a></div>
+  </div>
+</section>
 <footer class="su-footer">
   <div class="su-wrap">
     <div class="su-foot-grid">
@@ -1028,9 +918,9 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
         <p>Training, nutrition and a community of women, all in one app. Written and coached in the UK by Gabby.</p>
         <div class="su-stores"><a href="#"><img src="images/img-41.webp" alt="Download on the App Store"></a><a href="#"><img src="images/img-42.webp" alt="Get it on Google Play"></a></div>
       </div>
-      <div><h4>Membership</h4><ul><li><a href="#trial">What's inside</a></li><li><a href="https://join.shapeupwithgabby.co.uk/auth/login">Member login</a></li></ul></div>
-      <div><h4>Programmes</h4><ul><li><a href="#trial">Island Body V2</a></li><li><a href="#trial">Strength Is Power</a></li><li><a href="#trial">HGS Summer Programme</a></li><li><a href="#trial">Shred in 28</a></li><li><a href="#trial">SAS: Strength &amp; Sustain</a></li><li><a href="#trial">8 Week Glute Programme</a></li><li><a href="#trial">Reset &amp; Shred</a></li></ul></div>
-      <div><h4>Help &amp; social</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="mailto:support@shapeupwithgabby.co.uk">Contact</a></li><li><a href="#results">Results</a></li><li><a href="https://www.instagram.com/gabbydawnallen/?hl=en" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div><h4>Membership</h4><ul><li><a href="#inside">What's inside</a></li><li><a href="https://join.shapeupwithgabby.co.uk/auth/login">Member login</a></li></ul></div>
+      <div><h4>Programmes</h4><ul><li><a href="#inside">Island Body V2</a></li><li><a href="#inside">Strength Is Power</a></li><li><a href="#inside">HGS Summer Programme</a></li><li><a href="#inside">Shred in 28</a></li><li><a href="#inside">SAS: Strength &amp; Sustain</a></li><li><a href="#inside">8 Week Glute Programme</a></li><li><a href="#inside">Reset &amp; Shred</a></li></ul></div>
+      <div><h4>Help &amp; social</h4><ul><li><a href="mailto:support@shapeupwithgabby.co.uk">Contact</a></li><li><a href="https://www.instagram.com/gabbydawnallen/?hl=en" target="_blank" rel="noopener">Instagram</a></li></ul></div>
     </div>
     <div class="su-bigmark"><img src="images/img-01.webp" alt=""></div>
     <div class="su-legal">
@@ -1052,11 +942,13 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
   tr.addEventListener('scroll',upd);window.addEventListener('resize',upd);upd();
   }
   var tf=document.getElementById('suTfTrack'),ta=document.querySelectorAll('.su-tf-arrow');
+  if(tf&&ta.length){
   function tfu(){ta[0].disabled=tf.scrollLeft<5;ta[1].disabled=tf.scrollLeft+tf.clientWidth>=tf.scrollWidth-5}
   ta.forEach(function(a){a.addEventListener('click',function(){tf.scrollBy({left:(tf.querySelector('.su-tf').offsetWidth+14)*a.dataset.dir})})});
   tf.addEventListener('scroll',tfu);window.addEventListener('resize',tfu);tfu();
-  document.querySelectorAll('a[href="#trial"]').forEach(function(a){a.addEventListener('click',function(e){
-    var s=document.getElementById('trial');if(!s)return;e.preventDefault();
+  }
+  document.querySelectorAll('a[href="#checkout"]').forEach(function(a){a.addEventListener('click',function(e){
+    var s=document.getElementById('checkout');if(!s)return;e.preventDefault();
     var h=document.querySelector('.su-nav'),off=(h?h.getBoundingClientRect().bottom:0)+16;
     var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     window.scrollTo({top:s.getBoundingClientRect().top+window.pageYOffset-off,behavior:reduce?'auto':'smooth'});
@@ -1079,7 +971,7 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
     if(!ms)clearInterval(iv);
   }
   var iv=setInterval(tick,1000);tick();
-  var bar=document.getElementById('bfBuy'),hero=document.getElementById('top'),pr=document.getElementById('trial');
+  var bar=document.getElementById('bfBuy'),hero=document.getElementById('top'),pr=document.getElementById('checkout');
   function bb(){var past=hero.getBoundingClientRect().bottom<0,r=pr.getBoundingClientRect(),inP=r.top<innerHeight&&r.bottom>0;bar.classList.toggle('show',past&&!inP)}
   addEventListener('scroll',bb,{passive:true});bb();
   // offer reminders (bottom left)
