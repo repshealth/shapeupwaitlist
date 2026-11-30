@@ -154,5 +154,5 @@ k = t.rindex('</style>'); t = t[:k] + CSS + t[k:]
 for bad in ['60%', '£119', '£49', 'Claim', 'href="#pricing"', 'bfTrial']:
     if bad in t.split('</head>',1)[1]:
         print('WARNING leftover:', bad, t.split('</head>',1)[1].count(bad))
-(ROOT / 'black-friday-free-trial.html').write_text(t)
-print('wrote black-friday-free-trial.html')
+(ROOT / 'free-trial.html').write_text(t)
+print('wrote free-trial.html')
