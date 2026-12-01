@@ -649,8 +649,18 @@ TRIAL_HTML = f"""
 </script>
 """
 t2 = t2.replace('</style>', TRIAL_CSS + '</style>', 1) if False else t2
+# Black Friday sale page: no free trial anywhere (no trial card, no trial pop-up)
+sale = t2
+_ci = sale.index('      <article class="bf-plan bf-plan--trial">'); _cj = sale.index('</article>', _ci) + len('</article>\n')
+sale = sale[:_ci] + sale[_cj:]
+for _x in ['.bf-plans{grid-template-columns:1.2fr 1fr 1fr;max-width:1140px}',
+           '@media (max-width:1100px){.bf-plans{grid-template-columns:1fr 1fr;max-width:920px}.bf-plan--main{grid-column:1/-1}}',
+           '@media (min-width:1101px){.bf-plans{gap:18px}.bf-plan{padding:34px 26px}.bf-plan h3{font-size:24px;padding-right:44px}.bf-plan .price b{font-size:56px}.bf-plan--main .price b{font-size:64px}}']:
+    assert _x in sale; sale = sale.replace(_x, '')
+assert 'free-tria' not in sale
+open('black-friday-sale.html', 'w').write(sale)
+# homepage: trial card in the checkout + the 20s trial pop-up
 _i = t2.rindex('</style>'); t2 = t2[:_i] + TRIAL_CSS + t2[_i:]
 _j = t2.rindex('</body>'); t2 = t2[:_j] + TRIAL_HTML + t2[_j:]
-open('black-friday-sale.html', 'w').write(t2)
-open('index.html', 'w').write(t2)  # homepage now uses the photo hero too
+open('index.html', 'w').write(t2)
 print('wrote index.html and black-friday-sale.html', len(t))
