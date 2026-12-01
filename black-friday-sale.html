@@ -713,6 +713,12 @@ html,body{overflow-x:clip}
 .bf-final .su-h2 strong{display:block;margin-top:6px}
 .bf-final p{margin:0 auto 30px;line-height:1.6}
 .bf-final .bf-timer{margin:0 auto 34px}
+.bf-plans{grid-template-columns:1.2fr 1fr 1fr;max-width:1140px}
+.bf-plan--trial{background:#fff;border:2px dashed var(--su-blue)}
+@media (min-width:1101px){.bf-plans{gap:18px}.bf-plan{padding:34px 26px}.bf-plan h3{font-size:24px;padding-right:44px}.bf-plan .price b{font-size:56px}.bf-plan--main .price b{font-size:64px}}
+.bf-plan--trial .su-btn{background:#fff;color:var(--su-blue-deep);border:2px solid var(--su-blue)}
+@media (max-width:1100px){.bf-plans{grid-template-columns:1fr 1fr;max-width:920px}.bf-plan--main{grid-column:1/-1}}
+@media (max-width:640px){.bf-plans{grid-template-columns:1fr}}
 /* the yellow accents: only on blue backgrounds */
 .bf-strip .bf-btn,.su-compare .su-btn--yellow{background:var(--su-yellow);color:var(--su-ink)}
 
@@ -872,6 +878,19 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
         </ul>
         <a class="su-btn" href="https://join.shapeupapp.co.uk/p/shape-up-membership-2/3-month">Get quarterly</a>
         <small>Billed £49.99 every 3 months</small>
+      </article>
+      <article class="bf-plan bf-plan--trial">
+        <span class="term">Not sure yet?</span>
+        <h3>7-day free trial</h3>
+        <div class="price"><b>Free</b><span>for 7 days</span></div>
+        <span class="save">Black Friday free trial</span>
+        <ul>
+          <li>The full Shape Up app, nothing held back</li>
+          <li>Every programme, meal plan and challenge</li>
+          <li>Try it before you commit</li>
+        </ul>
+        <a class="su-btn" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start free trial</a>
+        <small>Full details are shown at checkout before you start.</small>
       </article>
     </div>
   </div>
