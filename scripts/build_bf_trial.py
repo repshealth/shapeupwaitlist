@@ -36,11 +36,11 @@ t = re.sub(r'<p class="lead">Up to 60% off memberships\.[^<]*</p>',
 t = re.sub(r'<a class="su-btn su-btn--blue bf-shine" href="[^"]*">Claim 60% off</a>',
            f'<a class="su-btn su-btn--blue bf-shine" href="{TRIAL_URL}">Start my free trial</a>', t, count=1)
 t = t.replace('<a class="su-btn su-btn--outline" href="#programmes">See what\'s inside', '<a class="su-btn su-btn--outline" href="#inside">See what you get', 1)
-t = t.replace('<div class="su-hero-note">Black Friday prices end Cyber Monday</div>', '<div class="su-hero-note">Black Friday ends at midnight tonight</div>', 1)
+t = t.replace('<div class="su-hero-note">Black Friday prices end Cyber Monday</div>', '<div class="su-hero-note">Black Friday ends 8am Wednesday</div>', 1)
 t = t.replace('<div class="bf-burst" aria-hidden="true"><b>60%</b>off</div>', '<div class="bf-burst bf-burst--trial" aria-hidden="true"><b>7</b>days free</div>', 1)
 
 # ticker
-item = '<span><b>Black Friday</b></span><span class="spark">✦</span><span><b>7 days</b> free</span><span class="spark">✦</span><span><b>Every</b> programme</span><span class="spark">✦</span><span><b>Meal plans</b> &amp; recipes</span><span class="spark">✦</span><span><b>12,400</b> women</span><span class="spark">✦</span><span><b>Ends</b> at midnight</span><span class="spark">✦</span>'
+item = '<span><b>Black Friday</b></span><span class="spark">✦</span><span><b>7 days</b> free</span><span class="spark">✦</span><span><b>Every</b> programme</span><span class="spark">✦</span><span><b>Meal plans</b> &amp; recipes</span><span class="spark">✦</span><span><b>12,400</b> women</span><span class="spark">✦</span><span><b>Ends</b> 8am Wednesday</span><span class="spark">✦</span>'
 t = re.sub(r'(<div class="su-ticker-track">).*?(</div>)', lambda m: m.group(1) + '\n        ' + item * 2 + '\n      ' + m.group(2), t, count=1, flags=re.S)
 
 # checkout: one offer, the free trial (replaces pricing + programmes + strip)
@@ -107,7 +107,7 @@ t = t.replace('<a class="su-btn" href="#pricing">60% off</a></div>', f'<a class=
 # offer reminders: trial messages instead of prices
 t = re.sub(r"var MSG=\[.*?\n  \];", """var MSG=[
     ['🎁','Try Shape Up free for 7 days',function(){return 'Every programme, meal plan and challenge'}],
-    ['⏰','Black Friday ends at midnight',left],
+    ['⏰','Black Friday ends 8am Wednesday',left],
     ['💪','Already thinking about it?',function(){return 'Start your free week today'}]
   ];""", t, count=1, flags=re.S)
 # scripts: programme carousel no longer exists, and the pricing anchor is now #trial

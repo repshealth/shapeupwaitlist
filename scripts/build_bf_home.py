@@ -8,7 +8,7 @@ Edit the OFFER / END / CHECKOUT values below, then rebuild.
 """
 import re
 
-END = '2026-12-01T00:00:00Z'          # countdown end: midnight at the end of Cyber Monday (30 Nov, UK time)
+END = '2026-12-02T08:00:00Z'          # countdown end: extended to 8am Wed 2 Dec (UK time = UTC in December)
 CHECKOUT_ANNUAL = 'https://join.shapeupapp.co.uk/p/shape-up-membership-2/yearly'
 CHECKOUT_QUARTER = 'https://join.shapeupapp.co.uk/p/shape-up-membership-2/3-month'
 CHECKOUT_TRIAL = 'https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly'
@@ -42,7 +42,7 @@ TIMER = '''<div class="bf-timer" data-cd role="timer" aria-label="Time left on t
 # ---------- head ----------
 t = re.sub(r'<title>[^<]*</title>', '<title>Black Friday: 60% Off Annual Membership | Shape Up with Gabby</title>', t, count=1)
 t = re.sub(r'<meta name="description" content="[^"]*">',
-           '<meta name="description" content="Black Friday at Shape Up with Gabby: the annual membership is 60% off at £119.99 a year, about 33p a day. Quarterly is £49.99. Ends Cyber Monday.">', t, count=1)
+           '<meta name="description" content="Black Friday at Shape Up with Gabby: the annual membership is 60% off at £119.99 a year, about 33p a day. Quarterly is £49.99. Ends 8am Wednesday 2 December.">', t, count=1)
 
 CSS = '''
 /* ===== BLACK FRIDAY LAYER ===== */
@@ -336,7 +336,7 @@ HERO = f'''<!-- ===== HERO (Black Friday, brand colours) ===== -->
         <a class="su-btn su-btn--blue bf-shine" href="{CHECKOUT_ANNUAL}">Claim 60% off</a>
         <a class="su-btn su-btn--outline" href="#inside">See what's inside <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="su-hero-note">Black Friday prices end Cyber Monday</div>
+      <div class="su-hero-note">Black Friday prices end 8am Wednesday</div>
     </div>
     <div class="su-hero-art">
       <img class="su-hero-gabby" src="images/img-10.webp" alt="Gabby, founder of Shape Up">
@@ -348,7 +348,7 @@ HERO = f'''<!-- ===== HERO (Black Friday, brand colours) ===== -->
   <div class="su-ticker" aria-hidden="true">
     <div class="su-ticker-band">
       <div class="su-ticker-track">
-        {''.join('<span><b>Black Friday</b></span><span class="spark">✦</span><span><b>Up to 60%</b> off</span><span class="spark">✦</span><span><b>£119.99</b> a year</span><span class="spark">✦</span><span><b>33p</b> a day</span><span class="spark">✦</span><span><b>Ends</b> Cyber Monday</span><span class="spark">✦</span>' for _ in range(2))}
+        {''.join('<span><b>Black Friday</b></span><span class="spark">✦</span><span><b>Up to 60%</b> off</span><span class="spark">✦</span><span><b>£119.99</b> a year</span><span class="spark">✦</span><span><b>33p</b> a day</span><span class="spark">✦</span><span><b>Extended</b> to 8am Wed</span><span class="spark">✦</span>' for _ in range(2))}
       </div>
     </div>
   </div>
@@ -478,12 +478,12 @@ t, n = re.subn(r'\n\s*<details><summary><span class="n">\d\d</span>Membership or
 assert n == 1, n
 
 # ---------- FAQ ----------
-rep('<small>From £24.99 a month, cancel anytime.</small>', '<small>Annual £119.99 a year · Quarterly £49.99 · ends Cyber Monday</small>')
+rep('<small>From £24.99 a month, cancel anytime.</small>', '<small>Annual £119.99 a year · Quarterly £49.99 · ends 8am Wednesday</small>')
 rep('What exactly do I get for £24.99 a month?', 'What exactly do I get with the membership?')
 faq_side = t.index('<div class="su-faq-side">')
 a = t.index('<a class="su-btn su-btn--yellow" href="#pricing">Start now</a>', faq_side)
 t = t[:a] + '<a class="su-btn su-btn--yellow" href="#pricing">Claim the offer</a>' + t[a + len('<a class="su-btn su-btn--yellow" href="#pricing">Start now</a>'):]
-NEW_FAQ = ('<details open><summary><span class="n">01</span>How long is the Black Friday offer on?<span class="t">+</span></summary><p>Until midnight at the end of Cyber Monday, 30 November. When the timer hits zero, prices go back to normal.</p></details>\n'
+NEW_FAQ = ('<details open><summary><span class="n">01</span>How long is the Black Friday offer on?<span class="t">+</span></summary><p>Extended until 8am on Wednesday 2 December. When the timer hits zero, prices go back to normal.</p></details>\n'
            '      <details><summary><span class="n">02</span>How does the annual offer work?<span class="t">+</span></summary><p>It\'s the annual membership: a full year of Shape Up for £119.99, 60% less than paying £24.99 a month for 12 months. That works out at about 33p a day.</p></details>\n      ')
 first = t.index('<details open><summary><span class="n">01</span>')
 t = t[:first] + NEW_FAQ + t[first:].replace('<details open><summary>', '<details><summary>', 1)
@@ -499,7 +499,7 @@ FINAL = f'''<section class="su-lead bf-final">
   <div class="su-wrap">
     <p class="su-eyebrow">Black Friday ends soon</p>
     <h2 class="su-h2">Don't miss<strong>60% off</strong></h2>
-    <p>£119.99 for the whole year until midnight on Cyber Monday. After that, it's gone.</p>
+    <p>£119.99 for the whole year until 8am on Wednesday. After that, it's gone.</p>
     {TIMER}
     <div><a class="su-btn" href="#pricing">Join now</a></div>
   </div>
@@ -534,7 +534,7 @@ SCRIPT = f'''<script>
   var MSG=[
     ['🔥','Keep the price for life',function(){{return 'Annual is £119.99 a year, was £299.88'}}],
     ['💪','Quarterly is £15 off',function(){{return '£49.99 every 3 months, was £64.99'}}],
-    ['⏰','Black Friday prices end Cyber Monday',left]
+    ['⏰','Black Friday prices end 8am Wednesday',left]
   ];
   function show(){{
     if(closed)return; var r=pr.getBoundingClientRect(); if(r.top<innerHeight&&r.bottom>0){{setTimeout(show,3000);return}}

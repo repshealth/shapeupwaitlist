@@ -714,6 +714,12 @@ html,body{overflow-x:clip}
 .bf-final .su-h2 strong{display:block;margin-top:6px}
 .bf-final p{margin:0 auto 30px;line-height:1.6}
 .bf-final .bf-timer{margin:0 auto 34px}
+.bf-plans{grid-template-columns:1.2fr 1fr 1fr;max-width:1140px}
+.bf-plan--trial{background:#fff;border:2px dashed var(--su-blue)}
+@media (min-width:1101px){.bf-plans{gap:18px}.bf-plan{padding:34px 26px}.bf-plan h3{font-size:24px;padding-right:44px}.bf-plan .price b{font-size:56px}.bf-plan--main .price b{font-size:64px}}
+.bf-plan--trial .su-btn{background:#fff;color:var(--su-blue-deep);border:2px solid var(--su-blue)}
+@media (max-width:1100px){.bf-plans{grid-template-columns:1fr 1fr;max-width:920px}.bf-plan--main{grid-column:1/-1}}
+@media (max-width:640px){.bf-plans{grid-template-columns:1fr}}
 /* the yellow accents: only on blue backgrounds */
 .bf-strip .bf-btn,.su-compare .su-btn--yellow{background:var(--su-yellow);color:var(--su-ink)}
 
@@ -844,7 +850,7 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
         <a class="su-btn su-btn--blue bf-shine" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start my free trial</a>
         <a class="su-btn su-btn--outline" href="#inside">See what you get <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="su-hero-note">Black Friday ends at midnight tonight</div>
+      <div class="su-hero-note">Black Friday prices end 8am Wednesday</div>
     </div>
     <div class="su-hero-art">
       <div class="su-phone su-hero-phone2"><img src="images/img-11.webp" alt="Shape Up meal plan screen"></div>
@@ -855,7 +861,7 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
   <div class="su-ticker" aria-hidden="true">
     <div class="su-ticker-band">
       <div class="su-ticker-track">
-        <span><b>Black Friday</b></span><span class="spark">✦</span><span><b>7 days</b> free</span><span class="spark">✦</span><span><b>Every</b> programme</span><span class="spark">✦</span><span><b>Meal plans</b> &amp; recipes</span><span class="spark">✦</span><span><b>12,400</b> women</span><span class="spark">✦</span><span><b>Ends</b> at midnight</span><span class="spark">✦</span><span><b>Black Friday</b></span><span class="spark">✦</span><span><b>7 days</b> free</span><span class="spark">✦</span><span><b>Every</b> programme</span><span class="spark">✦</span><span><b>Meal plans</b> &amp; recipes</span><span class="spark">✦</span><span><b>12,400</b> women</span><span class="spark">✦</span><span><b>Ends</b> at midnight</span><span class="spark">✦</span>
+        <span><b>Black Friday</b></span><span class="spark">✦</span><span><b>7 days</b> free</span><span class="spark">✦</span><span><b>Every</b> programme</span><span class="spark">✦</span><span><b>Meal plans</b> &amp; recipes</span><span class="spark">✦</span><span><b>12,400</b> women</span><span class="spark">✦</span><span><b>Ends</b> 8am Wednesday</span><span class="spark">✦</span><span><b>Black Friday</b></span><span class="spark">✦</span><span><b>7 days</b> free</span><span class="spark">✦</span><span><b>Every</b> programme</span><span class="spark">✦</span><span><b>Meal plans</b> &amp; recipes</span><span class="spark">✦</span><span><b>12,400</b> women</span><span class="spark">✦</span><span><b>Ends</b> 8am Wednesday</span><span class="spark">✦</span>
       </div>
     </div>
   </div>
@@ -960,7 +966,7 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
 <div class="bf-buybar" id="bfBuy"><div><b>7 days free</b><span>Ends in <span data-cd-text>--</span></span></div><a class="su-btn" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start free</a></div>
 <script>
 (function(){
-  var END=new Date('2026-12-01T00:00:00Z').getTime();
+  var END=new Date('2026-12-02T08:00:00Z').getTime();
   function pad(n){return (n<10?'0':'')+n}
   function tick(){
     var ms=Math.max(0,END-Date.now()),s=Math.floor(ms/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;
@@ -979,7 +985,7 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
   function left(){var ms=Math.max(0,END-Date.now()),s=Math.floor(ms/1000);return Math.floor(s/86400)+'d '+Math.floor(s%86400/3600)+'h '+Math.floor(s%3600/60)+'m left'}
   var MSG=[
     ['🎁','Try Shape Up free for 7 days',function(){return 'Every programme, meal plan and challenge'}],
-    ['⏰','Black Friday ends at midnight',left],
+    ['⏰','Black Friday ends 8am Wednesday',left],
     ['💪','Already thinking about it?',function(){return 'Start your free week today'}]
   ];
   function show(){
