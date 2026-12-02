@@ -816,6 +816,8 @@ body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;p
 @media (max-width:900px){.tr-grid{grid-template-columns:1fr 1fr}.tr-steps{grid-template-columns:1fr;gap:22px}}
 @media (max-width:560px){.tr-sec{padding:56px 0 64px}.tr-grid{grid-template-columns:1fr}}
 </style>
+<!-- REPS site tracking -->
+<script>/* REPS site tracking */(function(){try{var k="reps_v",v;try{v=localStorage.getItem(k);if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem(k,v)}}catch(e){v=Math.random().toString(36).slice(2)}var q=new URLSearchParams(location.search),b=JSON.stringify({c:"shape-up-with-gabby",v:v,u:location.href,t:document.title.slice(0,120),r:document.referrer,s:q.get("utm_source")||"",w:innerWidth});navigator.sendBeacon?navigator.sendBeacon("https://repshealthgrowth.com/api/fv",b):fetch("https://repshealthgrowth.com/api/fv",{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
 </head>
 <body>
 
