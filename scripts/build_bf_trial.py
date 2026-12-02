@@ -3,7 +3,7 @@ Built from the current homepage (index.html). Run: python3 scripts/build_bf_tria
 import re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TRIAL_URL = 'https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly'  # confirm with James
-t = (ROOT / 'index.html').read_text()
+t = (ROOT / 'scripts' / 'bf-home-source.txt').read_text()
 
 def cut(s, start, end_marker, repl=''):
     i = s.index(start); j = s.index(end_marker, i) + len(end_marker)

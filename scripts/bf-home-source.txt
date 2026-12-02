@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYFB4VHQ3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-KNYFB4VHQ3');
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1394121145302064');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1394121145302064&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zj3hmybd5e");
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Black Friday at Shape Up with Gabby: the annual membership is 60% off at £119.99 a year, about 33p a day. Quarterly is £49.99. Ends 8am Wednesday 2 December.">
+<meta name="rating" content="general">
+<title>Black Friday: 60% Off Annual Membership | Shape Up with Gabby</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens (map these to Elementor Global Colours / Fonts) ===== */
+:root{
+  --su-ink:#121212;
+  --su-body:#3d3d3d;
+  --su-muted:#7a7a7a;
+  --su-yellow:#FDE08D;
+  --su-cream:#FFF7DD;
+  --su-blue:#62BAF5;
+  --su-blue-soft:#EAF4FE;
+  --su-blue-line:#9FD2F8;
+  --su-white:#ffffff;
+  --su-head:'Oswald','Arial Narrow',Arial,sans-serif;
+  --su-text:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --su-wrap:1180px;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px)}
+body{margin:0;background:#fff;color:var(--su-ink);font-family:var(--su-text);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--su-blue);outline-offset:3px}
+.su-wrap{max-width:var(--su-wrap);margin:0 auto;padding:0 24px}
+
+/* Headings: light line + bold line */
+.su-h2{font-family:var(--su-head);text-transform:uppercase;font-size:clamp(36px,5vw,58px);line-height:1.02;margin:0;font-weight:300;letter-spacing:-.5px}
+.su-h2 strong{font-weight:700;display:block}
+.su-h2 b{font-weight:700}
+.su-eyebrow{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--su-muted);margin:0 0 14px}
+.su-intro{max-width:300px;font-size:14px;line-height:1.55;color:var(--su-ink);margin:0}
+.su-head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px}
+
+/* Buttons */
+.su-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-family:var(--su-text);font-weight:600;font-size:13px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;padding:15px 34px;border:1.5px solid transparent;cursor:pointer;transition:transform .15s ease}
+.su-btn:hover{transform:translateY(-1px)}
+.su-btn--blue{background:var(--su-blue);color:#fff}
+.su-btn--yellow{background:var(--su-yellow);color:var(--su-ink)}
+.su-btn--outline{background:#fff;border-color:var(--su-ink);color:var(--su-ink)}
+.su-btn--ghost{background:#fff;border-color:#cfcfcf;color:var(--su-ink)}
+
+/* ===== Header ===== */
+.su-header{position:sticky;top:0;z-index:50;padding:12px 24px 0;margin-bottom:-90px}
+.su-nav{max-width:1220px;margin:0 auto;background:rgba(255,253,245,.92);backdrop-filter:blur(10px);border-radius:999px;box-shadow:0 6px 24px rgba(180,150,60,.12);display:flex;align-items:center;justify-content:space-between;padding:10px 10px 10px 28px}
+.su-logo img{height:26px;width:auto}
+.su-nav ul{list-style:none;display:flex;gap:30px;margin:0;padding:0}
+.su-nav ul a{text-decoration:none;font-weight:600;font-size:13px}
+.su-nav-right{display:flex;align-items:center;gap:22px}
+.su-login{font-size:13px;font-weight:500;text-decoration:none;color:var(--su-ink)}
+.su-burger{display:none;width:42px;height:42px;border-radius:12px;background:var(--su-yellow);border:0;cursor:pointer;align-items:center;justify-content:center}
+.su-burger span{display:block;width:16px;height:2px;background:var(--su-ink);box-shadow:0 5px 0 var(--su-ink),0 -5px 0 var(--su-ink)}
+.su-mobile-menu{display:none}
+
+/* ===== Hero ===== */
+.su-hero{position:relative;background:radial-gradient(60% 55% at 62% 30%,#FFE9A8 0%,rgba(255,240,190,0) 70%),linear-gradient(180deg,#FFF6D9 0%,#FFFBEE 70%,#fff 100%);padding:150px 0 0;overflow:hidden}
+.su-hero-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:20px;min-height:560px}
+.su-rating{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:6px 14px 6px 6px;font-size:12px;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.su-avatars{display:flex}
+.su-avatars img{width:24px;height:24px;border-radius:50%;border:2px solid #fff;object-fit:cover;margin-left:-7px}
+.su-avatars img:first-child{margin-left:0}
+.su-stars{color:#F6C21B;letter-spacing:1px}
+.su-hero h1{font-family:var(--su-head);font-weight:500;text-transform:uppercase;font-size:clamp(40px,5.6vw,66px);line-height:1;margin:22px 0 16px;letter-spacing:-.3px}
+.su-hero p.lead{font-size:15px;margin:0 0 28px;max-width:430px}
+.su-hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.su-hero-note{font-size:11px;font-weight:600;letter-spacing:1.4px;color:var(--su-muted);margin-top:18px;text-transform:uppercase}
+.su-hero-art{position:relative;height:580px}
+.su-hero-gabby{position:absolute;left:0;bottom:-20px;height:600px;width:auto;z-index:1}
+.su-phone{background:#fff;border:3px solid var(--su-blue);border-radius:30px;padding:5px;box-shadow:0 18px 40px rgba(60,120,170,.18);overflow:hidden}
+.su-phone img{border-radius:24px;width:100%;height:auto}
+.su-hero-phone1{position:absolute;width:220px;left:250px;top:70px;transform:rotate(-4deg);z-index:3}
+.su-hero-phone2{position:absolute;width:190px;left:390px;top:20px;transform:rotate(-6deg);z-index:2}
+
+/* Stats ticker */
+.su-ticker{position:relative;z-index:4;margin-top:-30px;height:110px}
+.su-ticker::before{content:"";position:absolute;inset:30px -20px 20px;background:var(--su-yellow);transform:rotate(-1deg)}
+.su-ticker-band{position:absolute;left:-30px;right:-30px;top:20px;background:var(--su-blue);transform:rotate(-3deg);overflow:hidden;padding:14px 0;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.su-ticker-track{display:flex;gap:46px;width:max-content;animation:su-marquee 32s linear infinite;color:#fff;font-size:17px;text-transform:uppercase;white-space:nowrap;align-items:center}
+.su-ticker-track b{font-weight:700}
+.su-ticker-track .spark{color:#FFE08A;font-size:22px}
+@keyframes su-marquee{to{transform:translateX(-50%)}}
+
+/* ===== What Shape Up is ===== */
+.su-about{padding:70px 0 120px;position:relative}
+.su-about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.su-about p{max-width:400px;font-size:14.5px;margin:0 0 14px}
+.su-about p.sub{color:var(--su-body)}
+.su-about .su-h2{margin-bottom:26px}
+.su-facts{display:flex;gap:36px;margin-top:40px}
+.su-facts strong{display:block;font-family:var(--su-head);font-size:24px;font-weight:500;line-height:1.1}
+.su-facts span{font-size:10px;letter-spacing:1.3px;color:var(--su-muted);font-weight:600;text-transform:uppercase}
+.su-about-phones{position:relative;height:500px}
+.su-about-phones .a{position:absolute;width:200px;left:12%;top:60px}
+.su-about-phones .b{position:absolute;width:220px;left:40%;top:0;z-index:2}
+
+/* Wave divider helper */
+.su-wave{display:block;width:100%;height:70px}
+
+/* ===== What's inside (app spotlight) ===== */
+.su-fx{background:linear-gradient(180deg,var(--su-blue-soft) 0%,var(--su-blue-soft) 90%,#fff 100%);padding:50px 0 100px}
+.su-fx-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+.su-fx-intro{font-size:14.5px;max-width:420px;margin:18px 0 30px}
+.su-fx-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(0,0,0,.1)}
+.su-fx-item{border-bottom:1px solid rgba(0,0,0,.1)}
+.su-fx-item button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:44px 1fr 24px;align-items:center;padding:18px 0;font-family:var(--su-head);font-size:22px;font-weight:500;text-transform:uppercase;color:#6f7d8a;transition:color .2s}
+.su-fx-item button:focus-visible{outline:3px solid var(--su-blue);outline-offset:2px}
+.su-fx-item .ic{font-size:22px;filter:grayscale(1);opacity:.5;transition:all .2s}
+.su-fx-item .pl{font-family:var(--su-text);font-size:20px;font-weight:400;transition:transform .2s}
+.su-fx-item p{margin:0;max-height:0;overflow:hidden;font-size:14px;color:var(--su-body);padding-left:44px;transition:max-height .35s ease,padding .35s ease}
+.su-fx-item.on button{color:var(--su-ink)}
+.su-fx-item.on .ic{filter:none;opacity:1}
+.su-fx-item.on .pl{transform:rotate(45deg)}
+.su-fx-item.on p{max-height:120px;padding-bottom:18px}
+.su-fx-stage{position:relative;height:620px;display:flex;align-items:center;justify-content:center}
+.su-fx-stage::before{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:var(--su-yellow)}
+.su-fx-stage .su-phone{position:relative;width:280px;z-index:2}
+.su-fx img{transition:opacity .3s}
+.su-fx-chip{position:absolute;z-index:3;background:#fff;border-radius:14px;padding:10px 14px;font-size:12px;font-weight:600;box-shadow:0 12px 30px rgba(40,90,140,.15);display:flex;align-items:center;gap:8px}
+.su-fx-chip span{font-size:18px}
+.su-fx-chip.c1{top:110px;left:20px}.su-fx-chip.c2{bottom:120px;right:10px}
+.su-fx-cta{margin-top:30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.su-fx-cta small{font-size:12px;color:var(--su-muted)}
+.su-fx-tabs,.su-fx-panel{display:none}
+
+/* ===== Inside the app ===== */
+.su-app{padding:90px 0 110px}
+.su-app-phones{display:flex;justify-content:center;align-items:flex-start;gap:16px;margin:30px 0 48px}
+.su-app-phones .su-phone{width:166px;flex:0 0 auto;margin-top:70px}
+.su-app-phones .su-phone:nth-child(2),.su-app-phones .su-phone:nth-child(4){margin-top:30px}
+.su-app-phones .su-phone:nth-child(3){margin-top:0}
+.su-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:800px;margin:0 auto}
+.su-pill{border:1.5px solid var(--su-blue-line);background:#fff;border-radius:999px;padding:8px 18px;font-size:13.5px;font-weight:500}
+.su-pill:nth-child(odd){background:#D6ECFD}
+.su-pill i{font-style:normal;margin-right:6px}
+
+/* ===== Pricing ===== */
+.su-pricing{position:relative;background:linear-gradient(180deg,var(--su-cream) 0%,var(--su-cream) 88%,#fff 100%);padding:30px 0 70px;text-align:center}
+.su-pricing .su-h2 strong{display:inline}
+.su-pricing .lede{max-width:470px;margin:14px auto 46px;font-size:14px}
+.su-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left}
+.su-plan{position:relative;background:#fff;border:1.5px solid #F4E3A8;border-radius:16px;overflow:visible;display:flex;flex-direction:column}
+.su-plan .ph{height:180px;overflow:hidden;border-radius:15px 15px 0 0}
+.su-plan .ph img{width:100%;height:100%;object-fit:cover}
+.su-plan .bd{padding:18px 16px 24px;display:flex;flex-direction:column;flex:1}
+.su-plan .term{font-size:10px;font-weight:600;letter-spacing:1.6px;color:var(--su-muted);text-transform:uppercase}
+.su-plan .price{display:flex;align-items:baseline;gap:6px;margin:4px 0 8px;flex-wrap:wrap}
+.su-plan .price b{font-family:var(--su-head);font-size:40px;font-weight:700;line-height:1}
+.su-plan .price span{font-size:11px}
+.su-plan .day{align-self:flex-start;background:var(--su-yellow);border-radius:999px;font-size:10px;font-weight:700;letter-spacing:1px;padding:4px 10px;text-transform:uppercase;margin-bottom:16px}
+.su-plan .su-btn{width:100%;padding:12px}
+.su-plan .desc{border-top:1px solid #ddd;margin-top:14px;padding-top:14px;text-align:center;font-size:13px}
+.su-plan--pop{background:var(--su-yellow);border-color:var(--su-yellow)}
+.su-plan--pop .term{color:var(--su-ink)}
+.su-plan--pop .day{background:transparent;border:1.5px solid var(--su-ink)}
+.su-plan--pop .su-btn{background:#fff}
+.su-plan--pop .desc{border-color:rgba(0,0,0,.15)}
+.su-plan .badge{position:absolute;top:-10px;left:18px;z-index:2;background:#fff;border-radius:999px;font-size:9px;font-weight:700;letter-spacing:1.3px;padding:4px 10px;text-transform:uppercase;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.su-ticks{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;margin:28px 0 0;font-size:12px;list-style:none;padding:0}
+.su-ticks li{display:flex;align-items:center;gap:7px}
+.su-ticks li::before{content:"✓";display:inline-grid;place-items:center;width:15px;height:15px;border-radius:50%;background:var(--su-ink);color:#fff;font-size:9px;font-weight:700}
+.su-featured--hero{margin-top:34px;padding-top:22px;border-top:1px solid rgba(0,0,0,.08);max-width:440px}
+.su-featured--hero p{font-size:9px;letter-spacing:1.8px;font-weight:600;color:var(--su-muted);text-transform:uppercase;margin:0 0 12px}
+.su-featured--hero .logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.su-featured--hero img{height:22px;width:auto}
+.su-featured--hero .wf{background:#000;padding:3px 7px;height:24px}
+
+/* ===== Programmes ===== */
+.su-progs{padding:70px 0 100px}
+.su-prog-side{display:flex;flex-direction:column;align-items:flex-end;gap:18px}
+.su-arrows{display:flex;gap:10px}
+.su-arrow{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--su-ink);background:#fff;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;padding-bottom:3px}
+.su-arrow:hover{background:var(--su-yellow)}
+.su-arrow:disabled{opacity:.3;cursor:default;background:#fff}
+.su-prog-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px max(24px,calc((100vw - var(--su-wrap))/2 + 24px)) 18px;scroll-padding-left:max(24px,calc((100vw - var(--su-wrap))/2 + 24px));scrollbar-width:none}
+.su-prog-track::-webkit-scrollbar{display:none}
+.su-pcard{flex:0 0 300px;scroll-snap-align:start}
+.su-pcard{position:relative}
+.su-pcard .ph img{transition:transform .4s ease}
+.su-pcard:hover .ph img{transform:scale(1.04)}
+.su-pcard-more{display:inline-block;margin-top:12px;font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--su-ink);border-bottom:2px solid var(--su-yellow);padding-bottom:2px}
+.su-pcard-link{position:absolute;inset:0;z-index:4;border-radius:16px}
+.su-pcard .ph{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#eee;margin-bottom:16px}
+.su-pcard .ph img{width:100%;height:100%;object-fit:cover}
+.su-pcard h3{font-family:var(--su-head);font-weight:500;font-size:20px;text-transform:uppercase;margin:0 0 6px}
+.su-pcard p:not(.su-meta){font-size:13px;color:var(--su-body);margin:0;line-height:1.5}
+.su-pcard .play{position:absolute;top:14px;left:14px;width:42px;height:42px;border-radius:50%;background:var(--su-blue);display:grid;place-items:center;color:#fff;font-size:13px;border:0;cursor:pointer}
+.su-tag{position:absolute;top:12px;left:12px;background:var(--su-yellow);font-family:var(--su-head);font-weight:700;font-size:11px;letter-spacing:.6px;padding:3px 8px;border-radius:4px;text-transform:uppercase}
+.su-meta{font-size:9.5px;letter-spacing:1.5px;font-weight:600;color:var(--su-muted);text-transform:uppercase;margin:0 0 6px}
+.su-compare{margin-top:30px;background:var(--su-blue);border-radius:14px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 22px 22px 22px}
+.su-compare p{margin:0;font-size:15.5px;max-width:460px}
+
+.su-oneoff-btn{display:flex;justify-content:center;margin-top:14px}
+.su-oneoff-btn .su-btn:hover{background:var(--su-yellow);border-color:var(--su-yellow)}
+
+/* ===== Results ===== */
+.su-results{padding:30px 0 80px}
+.su-reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.su-review{border:1px solid #e3e3e3;border-radius:16px;padding:22px 18px}
+.su-review .stars{color:#F6C21B;font-size:12px;letter-spacing:2px}
+.su-review blockquote{margin:12px 0 14px;font-size:13.5px;font-weight:500;line-height:1.45}
+.su-review cite{font-style:normal;font-size:9.5px;letter-spacing:1.3px;font-weight:600;color:var(--su-muted);text-transform:uppercase}
+.su-videos-h{font-family:var(--su-head);font-weight:500;font-size:20px;text-transform:uppercase;margin:46px 0 14px}
+
+.su-story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:18px;overflow:hidden;background:var(--su-yellow)}
+.su-story .ph{position:relative;background:#fff;min-height:460px}
+.su-story .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.su-story .txt{padding:34px 34px 30px;display:flex;flex-direction:column}
+.su-story .stars{color:#fff;font-size:13px;letter-spacing:2px}
+.su-story h3{font-family:var(--su-head);font-weight:700;font-size:30px;text-transform:uppercase;margin:10px 0 18px;line-height:1.05}
+.su-story .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:22px}
+.su-story .stats div{background:#fff;border-radius:12px;padding:12px 12px 10px}
+.su-story .stats b{display:block;font-family:var(--su-head);font-size:28px;font-weight:700;line-height:1}
+.su-story .stats span{font-size:10.5px;line-height:1.3;display:block;margin-top:4px}
+.su-story blockquote{margin:0 0 12px;font-size:16px;font-weight:500;line-height:1.45}
+.su-story .extra{margin:0;font-size:13.5px;line-height:1.5}
+.su-story cite{font-style:normal;font-size:10px;letter-spacing:1.4px;font-weight:700;text-transform:uppercase;margin-top:auto;padding-top:20px}
+.lbl{position:absolute;top:12px;z-index:2;font-size:9px;letter-spacing:1px;font-weight:700;padding:3px 8px;border-radius:4px;text-transform:uppercase}
+.lbl.b{left:12px;background:var(--su-yellow);color:var(--su-ink)}
+.lbl.a{left:calc(50% + 10px);background:var(--su-blue);color:#fff}
+.su-tf-head{display:flex;justify-content:space-between;align-items:flex-end;margin-top:46px;margin-bottom:14px}
+.su-tf-head .su-videos-h{margin:0}
+.su-tf-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:0 max(24px,calc((100vw - var(--su-wrap))/2 + 24px)) 6px;scroll-padding-left:max(24px,calc((100vw - var(--su-wrap))/2 + 24px));scrollbar-width:none}
+.su-tf-track::-webkit-scrollbar{display:none}
+.su-tf{position:relative;flex:0 0 340px;aspect-ratio:1/1;margin:0;border-radius:16px;overflow:hidden;background:#f3f3f3;scroll-snap-align:start}
+.su-tf img{width:100%;height:100%;object-fit:cover}
+
+/* ===== Meet Gabby ===== */
+.su-gabby{background:linear-gradient(180deg,#fff 0%,var(--su-cream) 12%,var(--su-cream) 88%,#fff 100%);padding:90px 0}
+.su-gabby-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center}
+.su-gabby-ph{position:relative}
+.su-gabby-ph img{border-radius:14px;width:100%;height:560px;object-fit:contain;background:#FAFAFA}
+.su-gabby-ph .note{position:absolute;left:-8px;bottom:-8px;background:var(--su-yellow);border-radius:8px;padding:12px 14px;font-size:10px;font-weight:600;max-width:150px;line-height:1.35}
+.su-gabby .su-eyebrow{color:var(--su-ink)}
+.su-gabby .su-h2{font-size:clamp(34px,4.5vw,48px);margin-bottom:18px}
+.su-gabby p{font-size:13.5px;margin:0 0 12px}
+.su-creds{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0 30px;max-width:430px}
+.su-creds .ic{font-size:18px}
+.su-creds b{display:block;font-family:var(--su-head);font-size:19px;font-weight:500;line-height:1.2}
+.su-creds span{font-size:10px;line-height:1.35;display:block;color:var(--su-body)}
+.su-insta{display:inline-flex;align-items:center;gap:8px;border:1px solid #e4d6a8;border-radius:999px;padding:11px 18px;background:#FFFBEF;font-size:10px;font-weight:700;letter-spacing:1.2px;text-decoration:none;text-transform:uppercase}
+
+/* ===== FAQ ===== */
+.su-faq{padding:60px 0 60px}
+.su-faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.su-faq-side p{font-size:12.5px;margin:12px 0 22px;max-width:260px}
+.su-faq-side a{font-weight:600;text-decoration:none;border-bottom:2px solid var(--su-yellow)}
+.su-faq-side small{display:block;margin-top:10px;font-size:10px;color:var(--su-muted)}
+.su-faq details{border-bottom:1px solid #e3e3e3}
+.su-faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:28px 1fr 26px;align-items:center;gap:0;padding:16px 0;font-weight:600;font-size:14px}
+.su-faq summary::-webkit-details-marker{display:none}
+.su-faq summary .n{font-size:9px;color:var(--su-muted);letter-spacing:1px}
+.su-faq summary .t{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1px solid #999;font-size:15px;font-weight:400;line-height:1}
+.su-faq details[open]{background:var(--su-blue-soft);border-radius:14px;border-bottom-color:transparent;padding:0 16px 18px;margin:0 -16px 6px}
+.su-faq details[open] summary .t{background:var(--su-blue);border-color:var(--su-blue);color:#fff;transform:rotate(45deg)}
+.su-faq details p{margin:0 0 0 28px;font-size:13.5px;color:var(--su-body);line-height:1.55}
+
+/* ===== Lead magnet ===== */
+.su-lead{background:var(--su-blue);color:#fff;padding:20px 0 60px;position:relative}
+.su-lead-grid{display:grid;grid-template-columns:1fr 360px;gap:60px;align-items:center}
+.su-lead .su-eyebrow{color:#fff}
+.su-lead .su-h2{font-size:clamp(34px,4.4vw,46px)}
+.su-lead p{font-size:12.5px;max-width:310px;margin:12px 0 0}
+.su-form{background:#fff;color:var(--su-ink);border-radius:16px;padding:20px}
+.su-form label{display:block;font-size:9px;font-weight:600;letter-spacing:1.4px;color:var(--su-muted);margin-bottom:10px;text-transform:uppercase}
+.su-form input{width:100%;font:inherit;font-size:13px;padding:12px 16px;border-radius:999px;border:1px solid #e5e5e5;background:#f6f6f6;margin-bottom:12px}
+.su-form .su-btn{width:100%;padding:13px}
+.su-form small{display:block;text-align:center;font-size:9.5px;margin-top:12px;color:var(--su-body)}
+
+/* ===== Footer ===== */
+.su-footer{background:var(--su-yellow);padding:20px 0 20px}
+.su-foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1.2fr .9fr;gap:30px;padding-bottom:40px;border-bottom:1px solid rgba(0,0,0,.12)}
+.su-foot-grid p{font-size:12px;margin:12px 0 18px;max-width:240px}
+.su-stores{display:flex;gap:8px}
+.su-stores img{height:30px;width:auto}
+.su-foot-grid h4{font-size:9px;letter-spacing:1.5px;font-weight:700;margin:6px 0 12px;text-transform:uppercase}
+.su-foot-grid ul{list-style:none;margin:0;padding:0}
+.su-foot-grid li{margin-bottom:5px}
+.su-foot-grid li a{font-size:12.5px;text-decoration:none}
+.su-bigmark{padding:40px 0 30px;border-bottom:1px solid rgba(0,0,0,.12)}
+.su-bigmark img{width:78%;height:auto;opacity:.92}
+.su-legal{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-top:14px;font-size:10px}
+.su-legal nav{display:flex;gap:20px}
+.su-legal a{text-decoration:none}
+
+/* ===== Tablet ===== */
+@media (max-width:1024px){
+  .su-nav ul{gap:18px}
+  .su-hero-phone1{left:150px}.su-hero-phone2{left:270px}
+  .su-app-phones .su-phone{width:140px!important}
+}
+/* ===== Mobile ===== */
+@media (max-width:820px){
+  body{font-size:14.5px}
+  .su-header{padding:10px 12px 0}
+  .su-nav{border-radius:18px;padding:10px 10px 10px 18px}
+  .su-nav ul,.su-nav-right .su-login,.su-nav-right .su-btn{display:none}
+  .su-burger{display:inline-flex}
+  .su-mobile-menu.open{display:block;background:#fff;border-radius:18px;margin-top:8px;padding:12px 18px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .su-mobile-menu a{display:block;padding:10px 0;text-decoration:none;font-weight:600;border-bottom:1px solid #eee}
+  .su-mobile-menu a:last-child{border:0}
+  .su-hero{padding-top:110px;text-align:center}
+  .su-hero-grid{grid-template-columns:1fr;min-height:0}
+  .su-hero p.lead{margin:0 auto 22px;font-size:13px}
+  .su-hero-ctas{flex-direction:column}
+  .su-hero-ctas .su-btn{width:100%}
+  .su-hero-art{height:400px;max-width:360px;margin:10px auto 0;width:100%}
+  .su-hero-gabby{height:420px;left:-30px}
+  .su-hero-phone1{width:150px;left:auto;right:30px;top:40px}
+  .su-hero-phone2{width:120px;left:auto;right:4px;top:10px}
+  .su-ticker{margin-top:-40px}
+  .su-ticker-track{font-size:14px}
+  .su-head-row{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:30px}
+  .su-intro{max-width:none}
+  .su-about{padding:40px 0 70px}
+  .su-about-grid{grid-template-columns:1fr;gap:30px}
+  .su-about-phones{height:330px;max-width:360px;margin:0 auto;width:100%}
+  .su-about-phones .a{width:140px;left:6%;top:40px}.su-about-phones .b{width:155px;left:40%}
+  .su-fx{padding:24px 0 60px}
+  .su-fx-grid{grid-template-columns:minmax(0,1fr);gap:0}
+  .su-fx .su-h2{font-size:34px}
+  .su-fx-intro{font-size:13.5px;margin:10px 0 18px}
+  .su-fx-list,.su-fx-stage{display:none}
+  .su-fx-tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -24px 14px;padding:0 24px}
+  .su-fx-tabs::-webkit-scrollbar{display:none}
+  .su-fx-tab{flex:0 0 auto;border:1.5px solid var(--su-blue-line);background:#fff;border-radius:999px;padding:8px 14px;font:600 12.5px var(--su-text);color:var(--su-ink);cursor:pointer;white-space:nowrap}
+  .su-fx-tab.on{background:var(--su-ink);border-color:var(--su-ink);color:#fff}
+  .su-fx-panel{display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:center;background:#fff;border-radius:20px;padding:14px;box-shadow:0 10px 30px rgba(40,90,140,.10);touch-action:pan-y}
+  .su-fx-panel .su-phone{border-width:2px;border-radius:20px;padding:3px;box-shadow:none}
+  .su-fx-panel .su-phone img{border-radius:16px}
+  .su-fx-panel .count{font-size:10px;font-weight:600;letter-spacing:1.4px;color:var(--su-muted)}
+  .su-fx-panel h3{font-family:var(--su-head);font-weight:700;text-transform:uppercase;font-size:20px;line-height:1.1;margin:4px 0 8px}
+  .su-fx-panel p{font-size:12.5px;line-height:1.5;margin:0;color:var(--su-body)}
+  .su-fx-panel .hint{display:block;margin-top:10px;font-size:10.5px;color:var(--su-blue);font-weight:600}
+  .su-fx-cta{margin-top:18px}
+  .su-fx-cta .su-btn{width:100%}
+  .su-fx-cta small{width:100%;text-align:center;margin-top:-6px}
+  .su-app{padding:60px 0 70px}
+  .su-app .su-head-row{align-items:center;text-align:center}
+  .su-app .su-intro{text-align:center}
+  .su-app-phones{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 24px 20px;margin:0 -24px 28px}
+  .su-app-phones .su-phone{width:200px!important;margin-top:0!important;scroll-snap-align:center}
+  .su-pills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px;max-width:none}
+  .su-pill,.su-pill:nth-child(odd){display:flex;align-items:center;gap:10px;background:none;border:0;border-bottom:1px solid #E3EDF6;border-radius:0;padding:10px 0;font-size:12.5px;font-weight:500;line-height:1.25}
+  .su-pill i{flex:0 0 30px;height:30px;margin:0;border-radius:9px;background:var(--su-blue-soft);display:grid;place-items:center;font-size:14px}
+  .su-plans{grid-template-columns:1fr;max-width:420px;margin:0 auto}
+  .su-ticks{flex-direction:column;align-items:flex-start;max-width:420px;margin:24px auto}
+  .su-featured--hero{margin:26px auto 0;padding-top:18px}
+  .su-featured--hero .logos{justify-content:center;gap:18px}
+  .su-featured--hero img{height:18px}.su-featured--hero .wf{height:20px}
+  .su-progs .su-head-row{align-items:center;text-align:center}
+  .su-prog-side{align-items:center}
+  .su-arrows{display:none}
+  .su-pcard{flex-basis:76%}
+  .su-oneoff-btn .su-btn{width:100%}
+  .su-compare{flex-direction:column;text-align:center}
+  .su-compare .su-btn{width:100%}
+  .su-results .su-head-row{align-items:center;text-align:center}
+  .su-story{grid-template-columns:1fr}
+  .su-story .ph{min-height:0;aspect-ratio:761/738}
+  .su-story .txt{padding:22px 20px 22px}
+  .su-story h3{font-size:26px;margin:8px 0 14px}
+  .su-story .stats b{font-size:22px}
+  .su-story blockquote{font-size:14.5px}
+  .su-tf-head{margin-top:34px}
+  .su-tf-head .su-arrows{display:none}
+  .su-tf{flex-basis:80%}
+  .su-reviews{grid-template-columns:1fr}
+  .su-gabby{padding:50px 0}
+  .su-gabby-grid{grid-template-columns:1fr}
+  .su-gabby-ph img{height:400px}
+  .su-faq-grid{grid-template-columns:1fr;gap:20px}
+  .su-faq-side{text-align:center}
+  .su-faq-side p{margin:12px auto 20px}
+  .su-lead-grid{grid-template-columns:1fr;gap:28px}
+  .su-foot-grid{grid-template-columns:1fr}
+  .su-bigmark img{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  .su-ticker-track{animation:none}
+  html{scroll-behavior:auto}
+  .su-btn:hover{transform:none}
+}
+html,body{overflow-x:clip}
+
+
+
+/* fixes: footer mark, Meet Gabby photo, reviews */
+.su-bigmark{padding:28px 0 22px}
+.su-bigmark img{width:auto;height:48px;max-width:60%;opacity:1}
+.su-gabby-ph img{object-fit:cover;object-position:50% 14%;background:none}
+.su-reviews{grid-template-columns:repeat(2,1fr)}
+@media (min-width:641px) and (max-width:900px){
+  .su-gabby-grid{grid-template-columns:.85fr 1fr;gap:30px;align-items:center}
+  .su-gabby-ph img{height:440px;box-shadow:0 14px 34px rgba(0,0,0,.08)}
+  .su-foot-grid{grid-template-columns:1fr 1fr;gap:26px 30px}
+}
+@media (max-width:640px){
+  .su-tf-track{display:grid;grid-template-columns:1fr 1fr;gap:8px;overflow:visible;padding:0 12px;scroll-snap-type:none}
+  .su-tf{flex:none;width:auto;border-radius:10px}
+  .su-tf .lbl{font-size:8px;padding:3px 6px;top:6px}
+  .su-tf .lbl.b{left:6px}
+  .su-tf .lbl.a{left:calc(50% + 6px)}
+  .su-gabby-ph{max-width:360px;margin:0 auto}
+  .su-bigmark img{height:36px}
+  .su-reviews{grid-template-columns:1fr}
+  .su-gabby-ph img{height:400px}
+}
+
+/* ===== BLACK FRIDAY LAYER ===== */
+:root{--bf-ink:#0d0d0d;--bf-ink2:#1a1a1a}
+.bf-bar{display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;background:var(--su-yellow);color:var(--bf-ink);margin:-12px -24px 12px;padding:11px 16px;font-family:var(--su-head);font-size:16px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+.bf-bar .cd{font-variant-numeric:tabular-nums;font-weight:700}
+.bf-bar a{color:var(--bf-ink);text-decoration:none;font-weight:700}
+.bf-hero{position:relative;overflow:hidden;color:#fff;padding:190px 0 140px;background:radial-gradient(42% 60% at 74% 48%,rgba(253,224,141,.10) 0%,rgba(253,224,141,0) 70%),var(--bf-ink);clip-path:polygon(0 0,100% 0,100% calc(100% - 5.3vw - 40px),0 calc(100% - 40px))}
+.su-ticker.bf-ticker{margin-top:-128px;height:110px;margin-bottom:-24px;z-index:5}
+.bf-ticker .su-ticker-band{background:var(--su-yellow)}
+.bf-ticker .su-ticker-track span,.bf-ticker .su-ticker-track b,.bf-ticker .su-ticker-track .spark{color:var(--bf-ink)}
+
+/* Hero: clean editorial layout */
+.bf-hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:end}
+.bf-copy{padding-bottom:120px}
+.bf-kicker{display:flex;align-items:center;gap:10px;margin:0 0 26px;font-size:12px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.bf-kicker b{color:var(--su-yellow);font-weight:700}
+.bf-kicker span{color:rgba(255,255,255,.3);font-weight:400}
+.bf-hero .lead s{color:rgba(255,255,255,.4);margin-left:4px}
+.bf-hero .lead strong{color:#fff}
+.bf-hero h1{font-family:var(--su-head);text-transform:uppercase;margin:0 0 36px;font-weight:700;line-height:.9;letter-spacing:-.5px}
+.bf-hero h1 .l1{display:block;font-size:clamp(56px,6vw,92px);color:var(--su-yellow);max-width:9.5em}
+.bf-hero h1 .l2{display:block;font-size:clamp(30px,3.4vw,50px);font-weight:400;color:#fff;letter-spacing:0;margin-top:6px}
+.bf-hero .lead{font-size:17px;line-height:1.6;color:rgba(255,255,255,.72);max-width:460px;margin:0 0 36px}
+.bf-price{display:flex;align-items:flex-end;gap:16px;margin:0 0 30px}
+.bf-price b{font-family:var(--su-head);font-size:64px;line-height:.85;font-weight:700;color:#fff}
+.bf-price div{display:flex;flex-direction:column;gap:4px;font-size:13px;color:rgba(255,255,255,.65)}
+.bf-price s{font-size:15px;color:rgba(255,255,255,.45)}
+.bf-timer{display:inline-flex;align-items:flex-start;gap:18px;font-family:var(--su-head);margin:0 0 34px}
+.bf-timer>div{display:flex;flex-direction:column;align-items:flex-start;min-width:48px}
+.bf-timer b{font-size:34px;line-height:1;font-weight:500;color:#fff;font-variant-numeric:tabular-nums}
+.bf-timer span{font-family:var(--su-text);font-size:10px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-top:6px}
+.bf-timer i{font-style:normal;font-size:26px;line-height:1.1;color:rgba(255,255,255,.25)}
+.bf-timer.ended b{color:rgba(255,255,255,.5)}
+.bf-ctas{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.bf-btn{background:var(--su-yellow);color:var(--bf-ink);padding:18px 38px}
+.bf-link{color:#fff;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding-bottom:3px}
+.bf-link:hover{border-color:var(--su-yellow)}
+.bf-art{position:relative;height:660px;margin-bottom:-60px}
+.bf-art .gabby{position:absolute;left:50%;bottom:0;height:100%;width:auto;max-width:none;transform:translateX(-50%);-webkit-mask-image:linear-gradient(180deg,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,#000 84%,transparent 100%)}
+.bf-strip .bf-timer{margin:0;gap:14px}
+.bf-strip .bf-timer b{font-size:26px}
+.bf-pricing .bf-timer{justify-content:center}
+.bf-pricing .bf-timer>div,.bf-final .bf-timer>div{align-items:center}
+.bf-final .bf-timer span{color:rgba(255,255,255,.8)}
+.bf-final .bf-timer i{color:rgba(255,255,255,.5)}
+
+.bf-pricing{background:var(--bf-ink);color:#fff;padding:90px 0 100px;text-align:center}
+.bf-pricing .su-eyebrow{color:var(--su-yellow)}
+.bf-pricing .su-h2 strong{color:var(--su-yellow)}
+.bf-excl{display:inline-block;margin:0 0 18px;background:var(--su-yellow);color:var(--bf-ink);font-family:var(--su-head);font-size:20px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:8px 18px;border-radius:6px}
+.bf-big{font-family:var(--su-head);text-transform:uppercase;font-weight:700;line-height:.88;letter-spacing:-1px;margin:0 0 22px;font-size:clamp(64px,9vw,140px);color:#fff}
+.bf-big strong{color:var(--su-yellow);font-weight:700}
+@media (max-width:640px){.bf-excl{font-size:16px}.bf-big{font-size:clamp(52px,16vw,76px)}}
+.bf-pricing .lede{max-width:560px;margin:0 auto 22px;color:rgba(255,255,255,.8)}
+.bf-plans{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;max-width:920px;margin:30px auto 0;text-align:left;align-items:stretch}
+.bf-plan{position:relative;background:var(--bf-ink2);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:30px 28px;display:flex;flex-direction:column}
+.bf-plan--main{background:var(--su-yellow);color:var(--bf-ink);border-color:var(--su-yellow);box-shadow:0 0 0 6px rgba(253,224,141,.15),0 30px 60px rgba(0,0,0,.4)}
+.bf-plan .flag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--bf-ink);color:var(--su-yellow);border:2px solid var(--su-yellow);border-radius:999px;padding:5px 14px;font-size:10.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+.bf-plan .term{font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;opacity:.75}
+.bf-plan h3{font-family:var(--su-head);text-transform:uppercase;font-size:30px;line-height:1;margin:6px 0 14px}
+.bf-plan .price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.bf-plan .price b{font-family:var(--su-head);font-size:64px;line-height:.9}
+.bf-plan .price s{font-size:20px;font-weight:600;opacity:.55}
+.bf-plan .price span{font-size:13px;font-weight:600}
+.bf-plan .save{display:inline-block;align-self:flex-start;margin:12px 0 16px;border-radius:999px;padding:6px 12px;font-size:11.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;background:var(--bf-ink);color:var(--su-yellow)}
+.bf-plan:not(.bf-plan--main) .save{background:rgba(253,224,141,.15);color:var(--su-yellow)}
+.bf-plan ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px;font-size:14px}
+.bf-plan li{display:flex;gap:10px;align-items:flex-start}
+.bf-plan li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--bf-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23FDE08D' stroke-width='3'/%3E%3C/svg%3E") center/12px no-repeat}
+.bf-plan:not(.bf-plan--main) li::before{background-color:rgba(255,255,255,.12)}
+.bf-plan .su-btn{margin-top:auto;width:100%}
+.bf-plan--main .su-btn{background:var(--bf-ink);color:#fff}
+.bf-plan:not(.bf-plan--main) .su-btn{background:#fff;color:var(--bf-ink)}
+.bf-plan small{display:block;text-align:center;margin-top:10px;font-size:11.5px;opacity:.7}
+.bf-pricing .su-ticks{justify-content:center;color:rgba(255,255,255,.8);margin-top:26px}
+
+.bf-strip{background:var(--bf-ink);color:#fff;padding:26px 0}
+.bf-strip .su-wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.bf-strip p{margin:0;font-family:var(--su-head);text-transform:uppercase;font-size:clamp(20px,2vw,26px);line-height:1.05}
+@media (min-width:901px){.bf-strip .su-wrap{flex-wrap:nowrap}.bf-strip .su-btn{flex:none}}
+.bf-strip p b{color:var(--su-yellow)}
+
+.bf-final{text-align:center}
+.bf-final .su-h2{color:#fff}
+.bf-final p{max-width:560px;margin:0 auto 22px;color:#fff}
+.bf-final .su-btn{background:var(--bf-ink);color:#fff}
+
+.bf-toast{position:fixed;left:18px;bottom:18px;z-index:70;display:flex;align-items:center;gap:12px;max-width:340px;background:#fff;color:var(--bf-ink);border-radius:14px;padding:12px 36px 12px 12px;box-shadow:0 14px 40px rgba(0,0,0,.25);border-left:5px solid var(--su-yellow);transform:translateY(160%);opacity:0;transition:transform .45s ease,opacity .45s ease;font-size:13px;line-height:1.35}
+.bf-toast.show{transform:none;opacity:1}
+.bf-toast .ic{flex:none;width:38px;height:38px;border-radius:10px;background:var(--bf-ink);color:var(--su-yellow);display:grid;place-items:center;font-size:18px}
+.bf-toast b{display:block;font-size:13.5px}
+.bf-toast small{display:block;color:#666;font-size:11.5px;margin-top:2px;font-variant-numeric:tabular-nums}
+.bf-toast button{position:absolute;top:6px;right:8px;border:0;background:none;font-size:16px;line-height:1;color:#999;cursor:pointer;padding:4px}
+.bf-buybar{display:none}
+@media (max-width:1100px){
+  .bf-hero{padding-top:160px;text-align:center}
+  .bf-hero-grid{grid-template-columns:1fr;gap:0}
+  .bf-copy{padding-bottom:0;max-width:680px;margin:0 auto;width:100%}
+  .bf-hero h1 .l1{max-width:none}
+  .bf-hero h1{text-align:center}
+  .bf-kicker,.bf-price,.bf-ctas{justify-content:center}
+  .bf-hero .lead{margin:0 auto 30px}
+  .bf-art{height:560px;max-width:480px;width:100%;margin:50px auto -50px}
+}
+@media (max-width:900px){
+  .bf-hero{padding-top:150px}
+  .bf-art{height:480px;max-width:420px;margin:40px auto -50px}
+  .bf-plans{grid-template-columns:1fr 1fr;gap:16px}
+  .bf-plan{padding:28px 22px}
+  .bf-plan .price b{font-size:50px}
+  .bf-strip .su-wrap{justify-content:center;text-align:center}
+}
+@media (max-width:640px){
+  .bf-plans{grid-template-columns:1fr}
+  .bf-hero{padding-top:140px}
+  .bf-hero h1 .l1{font-size:clamp(42px,12.5vw,60px);max-width:none}
+  .bf-kicker{flex-wrap:wrap;justify-content:center;gap:6px 10px;font-size:11px;letter-spacing:1.6px}
+  .bf-hero h1 .l2{font-size:clamp(24px,7.4vw,34px)}
+  .bf-price b{font-size:54px}
+  .bf-timer{gap:12px}
+  .bf-timer b{font-size:28px}
+  .bf-timer i{font-size:22px}
+  .bf-ctas{flex-direction:column;gap:18px}
+  .bf-ctas .su-btn{width:100%}
+  .bf-art{height:400px}
+  .bf-bar{margin:-10px -12px 10px;font-size:13px;gap:4px 12px;padding:8px 10px}
+  .bf-bar a{display:none}
+  .bf-plan{padding:28px 20px}
+  .bf-plan .price b{font-size:54px}
+  .bf-toast{left:10px;right:10px;max-width:none;bottom:84px}
+  .bf-buybar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:60;align-items:center;justify-content:space-between;gap:10px;background:var(--bf-ink);color:#fff;border-radius:18px;padding:10px 10px 10px 16px;box-shadow:0 12px 30px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .3s ease}
+  .bf-buybar.show{transform:none}
+  .bf-buybar b{display:block;font-size:13px}
+  .bf-buybar span{font-size:11px;color:var(--su-yellow);font-variant-numeric:tabular-nums}
+  .bf-buybar .su-btn{width:auto;display:inline-flex;padding:12px 16px;background:var(--su-yellow);color:var(--bf-ink);font-size:11.5px}
+}
+@media (prefers-reduced-motion:reduce){.bf-toast{transition:none}}
+
+/* ===== BRAND (light) THEME: overrides the dark Black Friday styles ===== */
+@keyframes bfPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@keyframes bfDot{0%{box-shadow:0 0 0 0 rgba(98,186,245,.7)}70%{box-shadow:0 0 0 10px rgba(98,186,245,0)}100%{box-shadow:0 0 0 0 rgba(98,186,245,0)}}
+@keyframes bfShine{0%{transform:translateX(-120%) skewX(-20deg)}60%,100%{transform:translateX(320%) skewX(-20deg)}}
+@keyframes bfSpinBorder{to{--bf-a:360deg}}
+@keyframes bfWiggle{0%,92%,100%{transform:rotate(-8deg) scale(1)}95%{transform:rotate(4deg) scale(1.08)}}
+@keyframes bfFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@property --bf-a{syntax:'<angle>';inherits:false;initial-value:0deg}
+
+.bf-pill{display:inline-flex;align-items:center;gap:10px;background:var(--su-ink);color:#fff;border-radius:999px;padding:9px 18px 9px 14px;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;text-decoration:none;margin-top:8px}
+.bf-pill b{color:var(--su-yellow);font-weight:700}
+.bf-pill .dot{width:9px;height:9px;border-radius:50%;background:var(--su-blue);animation:bfDot 1.8s infinite}
+.bf-lhero h1 .bf-hl{position:relative;display:inline-block;z-index:0}
+.bf-lhero h1 .bf-hl::after{content:"";position:absolute;left:-4px;right:-4px;bottom:4px;height:38%;background:var(--su-yellow);z-index:-1;border-radius:4px}
+.bf-shine{position:relative;overflow:hidden}
+.bf-shine::after{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:bfShine 3.2s ease-in-out infinite}
+.bf-burst{position:absolute;z-index:4;right:4%;bottom:90px;width:118px;height:118px;border-radius:50%;background:var(--su-ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--su-head);text-transform:uppercase;font-size:14px;line-height:1;letter-spacing:1px;box-shadow:0 0 0 6px var(--su-yellow),0 18px 40px rgba(0,0,0,.2);animation:bfWiggle 4s ease-in-out infinite}
+.bf-burst b{font-size:40px;color:var(--su-yellow);font-weight:700}
+
+
+.bf-pricing{background:linear-gradient(180deg,#fff 0%,var(--su-cream) 18%,var(--su-cream) 82%,#fff 100%);color:var(--su-ink);padding:90px 0 100px}
+.bf-excl{background:var(--su-ink);color:var(--su-yellow);animation:bfPulse 2.4s ease-in-out infinite}
+.bf-big{color:var(--su-ink)}
+.bf-big strong{color:var(--su-blue)}
+.bf-pricing .lede{color:var(--su-body)}
+.bf-pricing .bf-timer b{color:var(--su-ink)}
+.bf-pricing .bf-timer span{color:var(--su-muted)}
+.bf-pricing .bf-timer i{color:rgba(0,0,0,.2)}
+.bf-pricing .bf-timer>div{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:10px 12px 8px;min-width:64px;box-shadow:0 6px 16px rgba(0,0,0,.05)}
+
+.bf-plans{align-items:center}
+.bf-plan{background:#fff;color:var(--su-ink);border:1px solid rgba(0,0,0,.1);box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.bf-plan:not(.bf-plan--main) .save{background:var(--su-blue-soft);color:var(--su-ink)}
+.bf-plan:not(.bf-plan--main) li::before{background-color:var(--su-blue)}
+.bf-plan:not(.bf-plan--main) .su-btn{background:var(--su-ink);color:#fff}
+.bf-plan small{color:var(--su-muted);opacity:1}
+
+/* the hero card: animated border, ribbon, gentle lift */
+.bf-plan--main{border:4px solid transparent;padding:38px 30px 30px;transform:scale(1.03);
+  background:linear-gradient(var(--su-yellow),var(--su-yellow)) padding-box,conic-gradient(from var(--bf-a),var(--su-blue),var(--su-ink),var(--su-yellow),var(--su-blue),var(--su-ink),var(--su-blue)) border-box;
+  animation:bfSpinBorder 4s linear infinite,bfFloat 5s ease-in-out infinite;
+  box-shadow:0 30px 60px rgba(98,186,245,.28),0 10px 24px rgba(0,0,0,.08)}
+.bf-plan--main .flag{background:var(--su-blue);color:#fff;border-color:#fff}
+.bf-plan--main .price b{animation:bfPulse 2.4s ease-in-out infinite;display:inline-block;transform-origin:left bottom}
+.bf-plan--main .save{background:var(--su-ink);color:var(--su-yellow)}
+.bf-ribbon{position:absolute;top:20px;right:-38px;transform:rotate(38deg);background:var(--su-ink);color:var(--su-yellow);font-family:var(--su-head);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:5px 40px;overflow:hidden}
+.bf-plan--main{overflow:visible}
+.bf-plan--main .bf-ribbon-wrap{position:absolute;inset:0;overflow:hidden;border-radius:24px;pointer-events:none}
+
+.bf-strip{background:var(--su-blue);color:#fff}
+.bf-strip p b{color:var(--su-ink)}
+.bf-strip .bf-timer b{color:#fff}
+.bf-strip .bf-timer span{color:rgba(255,255,255,.8)}
+.bf-strip .bf-timer i{color:rgba(255,255,255,.5)}
+.bf-strip .bf-btn{background:var(--su-yellow);color:var(--su-ink)}
+.bf-final .su-btn{background:var(--su-ink);color:#fff}
+.bf-buybar{background:var(--su-ink)}
+
+@media (max-width:900px){
+  .bf-plan--main{transform:none}
+  .bf-burst{width:92px;height:92px;bottom:60px;right:0}
+  .bf-burst b{font-size:30px}
+}
+@media (max-width:640px){
+  .bf-burst{width:80px;height:80px;font-size:11px;bottom:40px}
+  .bf-burst b{font-size:26px}
+  .bf-pill{font-size:10.5px;padding:8px 14px 8px 12px}
+  .bf-pricing .bf-timer>div{min-width:54px;padding:8px 6px}
+}
+@media (prefers-reduced-motion:reduce){.bf-plan--main,.bf-plan--main .price b,.bf-excl,.bf-burst,.bf-shine::after,.bf-pill .dot{animation:none}}
+
+/* ===== theme: blue & white (yellow only as an accent on a couple of buttons) ===== */
+:root{--su-blue-deep:#2E8FD6;--su-sky:#EAF4FE;--su-sky2:#D6ECFD}
+.su-btn--yellow{background:var(--su-blue);color:#fff}
+.su-btn--outline{border-color:var(--su-blue);color:var(--su-blue-deep)}
+.su-burger{background:var(--su-blue)}
+.su-burger span{background:#fff;box-shadow:0 5px 0 #fff,0 -5px 0 #fff}
+.bf-bar{background:var(--su-blue);color:#fff}
+.bf-bar a{color:#fff}
+.su-hero,.bf-lhero{background:linear-gradient(180deg,#fff 0%,var(--su-sky) 100%)!important}
+.bf-pill{background:var(--su-blue);color:#fff}
+.bf-pill b{color:#fff}
+.bf-pill .dot{background:#fff}
+.bf-lhero h1 .bf-hl::after{background:var(--su-sky2)}
+.bf-burst{background:var(--su-blue);box-shadow:0 0 0 6px #fff,0 18px 40px rgba(46,143,214,.35)}
+.bf-burst b{color:#fff}
+.su-ticker::before{background:var(--su-sky2)}
+.bf-ticker .su-ticker-band{background:var(--su-blue)}
+.bf-ticker .su-ticker-track span,.bf-ticker .su-ticker-track b,.bf-ticker .su-ticker-track .spark{color:#fff}
+.bf-pricing{background:linear-gradient(180deg,#fff 0%,var(--su-sky) 18%,var(--su-sky) 82%,#fff 100%)}
+.bf-excl{background:var(--su-blue);color:#fff}
+.bf-plan--main{background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--bf-a),var(--su-blue),var(--su-sky2),var(--su-blue-deep),var(--su-blue),var(--su-sky2),var(--su-blue)) border-box;color:var(--su-ink)}
+.bf-plan--main .save{background:var(--su-blue);color:#fff}
+.bf-ribbon{background:var(--su-blue);color:#fff}
+.bf-plan li::before{background-color:var(--su-blue)!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E")!important}
+.bf-plan--main .su-btn{background:var(--su-blue);color:#fff}
+.bf-plan:not(.bf-plan--main) .su-btn{background:#fff;color:var(--su-blue-deep);border:2px solid var(--su-blue)}
+.su-ticks li::before{background:var(--su-blue)}
+.su-tag{background:var(--su-blue);color:#fff}
+.su-arrow{border-color:var(--su-blue);color:var(--su-blue-deep)}
+.su-arrow:hover{background:var(--su-blue);color:#fff}
+.su-pcard-more{border-bottom-color:var(--su-blue)}
+.su-oneoff-btn .su-btn:hover{background:var(--su-blue);border-color:var(--su-blue);color:#fff}
+.su-story{background:var(--su-sky)}
+.lbl.b{background:#fff;color:var(--su-ink)}
+.su-gabby{background:linear-gradient(180deg,#fff 0%,var(--su-sky) 12%,var(--su-sky) 88%,#fff 100%)}
+.su-gabby-ph .note{background:var(--su-blue);color:#fff}
+.su-faq-side a{border-bottom-color:var(--su-blue)}
+.su-footer{background:var(--su-sky)}
+.bf-strip p b{color:#fff}
+.bf-final .su-btn{background:#fff;color:var(--su-blue-deep)}
+.bf-toast{border-left-color:var(--su-blue)}
+.bf-toast .ic{background:var(--su-sky);color:var(--su-blue)}
+.bf-buybar{background:var(--su-blue)}
+.bf-buybar span{color:#fff}
+.bf-buybar .su-btn{background:#fff;color:var(--su-blue-deep)}
+.su-ticker-track .spark{color:#fff}
+.su-story .stars,.su-review .stars,.su-stars{color:var(--su-blue)}
+.su-wave path[fill="#FDE08D"]{fill:var(--su-sky)}
+.bf-final .su-eyebrow{margin:0 auto 14px;text-align:center;justify-content:center}
+.bf-final .su-h2{line-height:1.02;margin:0 0 20px}
+.bf-final .su-h2 strong{display:block;margin-top:6px}
+.bf-final p{margin:0 auto 30px;line-height:1.6}
+.bf-final .bf-timer{margin:0 auto 34px}
+.bf-plans{grid-template-columns:1.2fr 1fr 1fr;max-width:1140px}
+.bf-plan--trial{background:#fff;border:2px dashed var(--su-blue)}
+@media (min-width:1101px){.bf-plans{gap:18px}.bf-plan{padding:34px 26px}.bf-plan h3{font-size:24px;padding-right:44px}.bf-plan .price b{font-size:56px}.bf-plan--main .price b{font-size:64px}}
+.bf-plan--trial .su-btn{background:#fff;color:var(--su-blue-deep);border:2px solid var(--su-blue)}
+@media (max-width:1100px){.bf-plans{grid-template-columns:1fr 1fr;max-width:920px}.bf-plan--main{grid-column:1/-1}}
+@media (max-width:640px){.bf-plans{grid-template-columns:1fr}}
+/* the yellow accents: only on blue backgrounds */
+.bf-strip .bf-btn,.su-compare .su-btn--yellow{background:var(--su-yellow);color:var(--su-ink)}
+
+/* test: full photo hero */
+.bf-photo{background:#fff!important}
+.bf-photo .su-wrap{position:relative;z-index:2}
+.bf-photo .su-ticker{position:relative;z-index:3}
+.bf-photo-bg{position:absolute;top:0;left:0;right:0;bottom:60px;z-index:0;overflow:hidden;background:#ececea}
+.bf-photo-bg picture,.bf-photo-bg img{display:block;width:100%;height:100%}
+.bf-photo-bg img{object-fit:cover;object-position:85% 0%}
+.bf-photo-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.85) 18%,rgba(255,255,255,0) 40%),linear-gradient(180deg,rgba(255,255,255,.6) 0%,rgba(255,255,255,0) 18%,rgba(255,255,255,0) 72%,rgba(234,244,254,.9) 100%)}
+.bf-photo .su-hero-art{height:600px}
+.bf-photo .su-hero-phone1{left:auto;right:-60px;top:130px;width:200px;transform:rotate(5deg)}
+.bf-photo .su-hero-phone2{left:auto;right:95px;top:200px;width:170px;transform:rotate(-6deg)}
+.bf-photo .su-phone{box-shadow:0 24px 50px rgba(20,60,100,.3)}
+.bf-photo .bf-burst{right:auto;left:78%;bottom:auto;top:70px}
+@media (min-width:1441px){.bf-photo-bg picture{position:absolute;top:0;bottom:0;left:calc(50% - 720px);width:1440px}.bf-photo-bg img{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+@media (min-width:1101px) and (max-width:1380px){.bf-photo .su-hero-phone1{right:0}.bf-photo .su-hero-phone2{right:150px}.bf-photo .bf-burst{left:72%}}
+@media (max-width:1100px){
+  .bf-photo{padding-top:calc(min(130vw,680px) + 70px)}
+  .bf-photo-bg{top:110px;bottom:auto;height:min(130vw,680px)}
+  .bf-photo-bg img{object-position:50% 75%}
+  .bf-photo-bg::after{background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,0) 8%,rgba(255,255,255,0) 66%,#fff 100%)}
+  .bf-photo .su-hero-art{height:340px;max-width:420px;margin:24px auto 0}
+  .bf-photo .su-hero-phone1{right:auto;left:calc(50% + 0px);top:30px;width:150px}
+  .bf-photo .su-hero-phone2{right:auto;left:calc(50% - 150px);top:60px;width:140px}
+  .bf-photo .bf-burst{left:auto;right:-6px;top:-10px;bottom:auto}
+}
+@media (min-width:641px) and (max-width:1100px){
+  .bf-photo{padding-top:640px}
+  .bf-photo-bg{height:560px}
+  .bf-photo-bg img{object-position:88% 0%}
+}
+
+/* 7-day free trial pop-up */
+.bf-trial{position:fixed;left:0;right:0;bottom:0;z-index:90;min-height:20vh;display:flex;align-items:center;background:var(--su-blue);color:#fff;box-shadow:0 -18px 50px rgba(20,60,100,.28);border-radius:28px 28px 0 0;transform:translateY(110%);transition:transform .55s cubic-bezier(.2,.9,.25,1.1);overflow:hidden}
+.bf-trial.is-in{transform:translateY(0)}
+.bf-trial::before{content:"";position:absolute;right:-80px;top:-120px;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.12)}
+.bf-trial-in{position:relative;width:100%;max-width:1180px;margin:0 auto;padding:26px 64px 26px 24px;display:flex;align-items:center;gap:28px}
+.bf-trial-badge{flex:0 0 auto;width:96px;height:96px;border-radius:50%;background:#fff;color:var(--su-blue-deep,#2E8FD6);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Oswald,sans-serif;line-height:1;box-shadow:0 10px 26px rgba(0,0,0,.15);animation:bfTrialPop 2.4s ease-in-out infinite}
+.bf-trial-badge b{font-size:40px;font-weight:700}
+.bf-trial-badge span{font-family:Poppins,sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;text-align:center;line-height:1.1}
+.bf-trial-copy{flex:1 1 auto;min-width:0}
+.bf-trial-eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.9;margin:0 0 6px}
+.bf-trial h3{font-family:Oswald,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(26px,3.2vw,40px);line-height:1.02;margin:0 0 8px;color:#fff}
+.bf-trial p.sub{margin:0;font-size:15px;line-height:1.5;opacity:.95}
+.bf-trial .su-btn{flex:0 0 auto;background:var(--su-yellow);color:var(--su-ink);white-space:nowrap}
+.bf-trial-x{position:absolute;top:14px;right:16px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.2);color:#fff;font-size:22px;line-height:38px;cursor:pointer}
+.bf-trial-x:hover{background:rgba(255,255,255,.35)}
+body.bf-trial-open .bf-toast,body.bf-trial-open .bf-buybar{opacity:0!important;pointer-events:none}
+@keyframes bfTrialPop{0%,100%{transform:scale(1) rotate(-4deg)}50%{transform:scale(1.07) rotate(3deg)}}
+@media (max-width:760px){
+  .bf-trial{border-radius:22px 22px 0 0}
+  .bf-trial-in{flex-wrap:wrap;gap:12px 16px;padding:20px 56px 20px 18px}
+  .bf-trial-badge{width:72px;height:72px}.bf-trial-badge b{font-size:28px}.bf-trial-badge span{font-size:8.5px}
+  .bf-trial-copy{flex:1 1 60%}
+  .bf-trial p.sub{font-size:13px}
+  .bf-trial h3{font-size:23px}
+  .bf-trial h3 .nw{display:block}
+  .bf-trial .su-btn{flex:1 1 100%;text-align:center;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){.bf-trial{transition:none}.bf-trial-badge{animation:none}}
+</style>
+<!-- REPS site tracking -->
+<script>/* REPS site tracking */(function(){try{var k="reps_v",v;try{v=localStorage.getItem(k);if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem(k,v)}}catch(e){v=Math.random().toString(36).slice(2)}var q=new URLSearchParams(location.search),b=JSON.stringify({c:"shape-up-with-gabby",v:v,u:location.href,t:document.title.slice(0,120),r:document.referrer,s:q.get("utm_source")||"",w:innerWidth});navigator.sendBeacon?navigator.sendBeacon("https://repshealthgrowth.com/api/fv",b):fetch("https://repshealthgrowth.com/api/fv",{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="su-header">
+  <div class="bf-bar"><span class="t">Black Friday · Up to 60% off</span><span class="cdw">Ends in <span class="cd" data-cd-text>--</span></span><a href="#pricing">Claim it →</a></div>
+  <nav class="su-nav" aria-label="Main">
+    <a href="#top" class="su-logo"><img src="images/img-01.webp" alt="Shape Up"></a>
+    <ul>
+      <li><a href="#programmes">What's Inside</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#programmes">Programmes</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="su-nav-right">
+      <a class="su-login" href="https://join.shapeupwithgabby.co.uk/auth/login">Login</a>
+      <a class="su-btn su-btn--yellow" href="#pricing">Get 60% off</a>
+      <button class="su-burger" aria-label="Open menu" aria-expanded="false" id="suBurger"><span></span></button>
+    </div>
+  </nav>
+  <div class="su-mobile-menu" id="suMenu">
+    <a href="#programmes">What's Inside</a><a href="#results">Results</a><a href="#pricing">Pricing</a><a href="#programmes">Programmes</a><a href="#faq">FAQ</a><a href="https://join.shapeupwithgabby.co.uk/auth/login">Login</a>
+  </div>
+</header>
+
+<!-- ===== HERO (Black Friday, brand colours) ===== -->
+<section class="su-hero bf-lhero bf-photo" id="top">
+  <div class="bf-photo-bg"><picture><source media="(max-width:640px)" srcset="images/bf-hero-studio-tall.webp"><img src="images/bf-hero-studio-wide.webp" alt="Gabby sitting on a box in a blue Shape Up set" fetchpriority="high"></picture></div>
+  <div class="su-wrap su-hero-grid">
+    <div>
+      <a class="bf-pill" href="#pricing"><span class="dot" aria-hidden="true"></span><b>Black Friday</b> Up to 60% off</a>
+      <h1>Shape Up's biggest<br><span class="bf-hl">ever sale.</span></h1>
+      <p class="lead">Up to 60% off memberships. Training, nutrition and 12,400 women training alongside you, in one app.</p>
+      <div class="su-hero-ctas">
+        <a class="su-btn su-btn--blue bf-shine" href="https://join.shapeupapp.co.uk/p/shape-up-membership-2/yearly">Claim 60% off</a>
+        <a class="su-btn su-btn--outline" href="#programmes">See what's inside <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="su-hero-note">Black Friday prices end 8am Wednesday</div>
+    </div>
+    <div class="su-hero-art">
+      <div class="su-phone su-hero-phone2"><img src="images/img-11.webp" alt="Shape Up meal plan screen"></div>
+      <div class="su-phone su-hero-phone1"><img src="images/img-12.webp" alt="Shape Up workout tracker screen"></div>
+      <div class="bf-burst" aria-hidden="true"><b>60%</b>off</div>
+    </div>
+  </div>
+  <div class="su-ticker" aria-hidden="true">
+    <div class="su-ticker-band">
+      <div class="su-ticker-track">
+        <span><b>Black Friday</b></span><span class="spark">✦</span><span><b>Up to 60%</b> off</span><span class="spark">✦</span><span><b>£119.99</b> a year</span><span class="spark">✦</span><span><b>33p</b> a day</span><span class="spark">✦</span><span><b>Extended</b> to 8am Wed</span><span class="spark">✦</span><span><b>Black Friday</b></span><span class="spark">✦</span><span><b>Up to 60%</b> off</span><span class="spark">✦</span><span><b>£119.99</b> a year</span><span class="spark">✦</span><span><b>33p</b> a day</span><span class="spark">✦</span><span><b>Extended</b> to 8am Wed</span><span class="spark">✦</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICING (Black Friday) ===== -->
+<section class="bf-pricing" id="pricing">
+  <div class="su-wrap">
+    <p class="bf-excl">Exclusive offer</p>
+    <h2 class="bf-big">Up to<br><strong>60% off</strong></h2>
+    <p class="lede">When the timer hits zero, prices go back to normal.</p>
+    <div class="bf-timer" data-cd role="timer" aria-label="Time left on the Black Friday offer">
+  <div><b class="d">00</b><span>Days</span></div><i>:</i>
+  <div><b class="h">00</b><span>Hours</span></div><i>:</i>
+  <div><b class="m">00</b><span>Mins</span></div><i>:</i>
+  <div><b class="s">00</b><span>Secs</span></div>
+</div>
+    <div class="bf-plans">
+      <article class="bf-plan bf-plan--main">
+        <span class="bf-ribbon-wrap" aria-hidden="true"><span class="bf-ribbon">Black Friday</span></span>
+        <span class="flag">Best value</span>
+        <h3>Annual Membership</h3>
+        <div class="price"><s>£299.88</s><b>£119.99</b><span>a year</span></div>
+        <span class="save">60% off · about 33p a day</span>
+        <ul>
+          <li>Every Shape Up programme, including Island Body V2 and Strength Is Power</li>
+          <li>Custom workouts from Gabby &amp; the Shape Up team</li>
+          <li>Meal plans, barcode scanner and calorie tracking</li>
+          <li>Cycle and habit tracking, plus the community</li>
+          <li>Access to all of Gabby's new programmes &amp; challenges</li>
+        </ul>
+        <a class="su-btn bf-shine" href="https://join.shapeupapp.co.uk/p/shape-up-membership-2/yearly">Get 60% off</a>
+        <small>60% less than 12 months at £24.99</small>
+      </article>
+      <article class="bf-plan">
+        <span class="term">Quarterly</span>
+        <h3>3 months</h3>
+        <div class="price"><s>£64.99</s><b>£49.99</b><span>every 3 months</span></div>
+        <span class="save">Save £15 every quarter</span>
+        <ul>
+          <li>The full Shape Up app, same as annual</li>
+          <li>Every programme and meal plan</li>
+          <li>About 55p a day</li>
+        </ul>
+        <a class="su-btn" href="https://join.shapeupapp.co.uk/p/shape-up-membership-2/3-month">Get quarterly</a>
+        <small>Billed £49.99 every 3 months</small>
+      </article>
+      <article class="bf-plan bf-plan--trial">
+        <span class="term">Not sure yet?</span>
+        <h3>7-day free trial</h3>
+        <div class="price"><b>Free</b><span>for 7 days</span></div>
+        <span class="save">Black Friday free trial</span>
+        <ul>
+          <li>The full Shape Up app, nothing held back</li>
+          <li>Every programme, meal plan and challenge</li>
+          <li>Try it before you commit</li>
+        </ul>
+        <a class="su-btn" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start free trial</a>
+        <small>Full details are shown at checkout before you start.</small>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROGRAMMES (included in membership) ===== -->
+<section class="su-progs" id="programmes">
+  <div class="su-wrap">
+    <div class="su-head-row">
+      <div>
+        <h2 class="su-h2">Every programme &amp; challenge<strong>included</strong></h2>
+      </div>
+      <div class="su-prog-side">
+        <p class="su-intro">Every programme Gabby writes is in the app from day one, plus every new one as it lands. No extra cost, nothing to unlock.</p>
+        <div class="su-arrows">
+          <button class="su-arrow" data-dir="-1" aria-label="Previous programmes">‹</button>
+          <button class="su-arrow" data-dir="1" aria-label="Next programmes">›</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="su-prog-track" id="suProgTrack" tabindex="0" aria-label="Programmes included in the membership">
+    <article class="su-pcard">
+      <div class="ph"><img src="images/img-43.webp" alt="Gabby in a tropical setting" style="object-position:50% 25%"><span class="su-tag">New programme!</span></div>
+      <p class="su-meta">8 weeks · strength + cardio</p>
+      <h3>Island Body V2</h3>
+      <p>The revamped version of the best selling Island Body programme. Lower body focused strength training paired with cardio, with clear progressions so every week builds on the last.</p>
+    </article>
+    <article class="su-pcard">
+      <div class="ph"><img src="images/img-44.webp" alt="Gabby in a strength pose" style="object-position:62% 55%"><span class="su-tag">New programme!</span></div>
+      <p class="su-meta">8 weeks · strength focus</p>
+      <h3>Strength Is Power</h3>
+      <p>Eight weeks built around getting genuinely stronger, with progressive sessions centred on the big compound lifts and clear weekly targets.</p>
+    </article>
+    <article class="su-pcard">
+      <div class="ph"><img src="images/img-20.webp" alt="Shape Up members on a group trip"></div>
+      <p class="su-meta">10 weeks · gym + home</p>
+      <h3>HGS Summer Programme</h3>
+      <p>Progressive training plus flexible nutrition, so you can actually enjoy the summer you're training for.</p>
+    </article>
+    <article class="su-pcard">
+      <div class="ph"><img src="images/img-21.webp" alt="Gabby in the gym with a barbell"></div>
+      <p class="su-meta">28 days · 4 days a week</p>
+      <h3>Shred in 28</h3>
+      <p>Four weeks to get fitter, leaner and stronger, structured so every session builds on the last.</p>
+    </article>
+    <article class="su-pcard">
+      <div class="ph"><img src="images/img-22.webp" alt="Gabby carrying a weighted pack" style="object-position:40% center"></div>
+      <p class="su-meta">8 weeks · 4 day split</p>
+      <h3>SAS: Strength &amp; Sustain</h3>
+      <p>Heavy compound lifts and conditioning circuits, built to make strength a habit rather than a phase.</p>
+    </article>
+    <article class="su-pcard">
+      <div class="ph"><img src="images/img-23.webp" alt="Gabby holding dumbbells" style="object-position:center 20%"></div>
+      <p class="su-meta">8 weeks · 4 day split</p>
+      <h3>Glute Programme</h3>
+      <p>Heavy compound lifts and conditioning circuits, built to make strength a habit rather than a phase.</p>
+    </article>
+    <article class="su-pcard">
+      <div class="ph"><img src="images/img-19.webp" alt="Gabby in training kit" style="object-position:center 20%"></div>
+      <p class="su-meta">Reset + rebuild</p>
+      <h3>Reset &amp; Shred</h3>
+      <p>Reset your routine and get back on track, with structured training that builds week on week.</p>
+    </article>
+  </div>
+  <div class="su-wrap">
+    <div class="su-compare">
+      <p>All of these, plus every new programme we add, for <b>£119.99</b> a year this Black Friday.</p>
+      <a class="su-btn su-btn--yellow" href="#pricing">Claim 60% off</a>
+    </div>
+
+  </div>
+</section>
+
+<div class="bf-strip">
+  <div class="su-wrap">
+    <p><b>Black Friday</b> · 60% off</p>
+    <div class="bf-timer" data-cd role="timer" aria-label="Time left on the Black Friday offer">
+  <div><b class="d">00</b><span>Days</span></div><i>:</i>
+  <div><b class="h">00</b><span>Hours</span></div><i>:</i>
+  <div><b class="m">00</b><span>Mins</span></div><i>:</i>
+  <div><b class="s">00</b><span>Secs</span></div>
+</div>
+    <a class="su-btn bf-btn" href="#pricing">Claim 60% off</a>
+  </div>
+</div>
+
+<!-- ===== RESULTS ===== -->
+<section class="su-results" id="results">
+  <div class="su-wrap">
+    <div class="su-head-row">
+      <div>
+        <p class="su-eyebrow">Results</p>
+        <h2 class="su-h2">Real women,<strong>real results</strong></h2>
+      </div>
+      <p class="su-intro" style="max-width:270px">Women supporting women, and it shows. Every woman here trained the same plans you'd start on Monday. Different goals, different starting points, same app.</p>
+    </div>
+    <article class="su-story">
+      <div class="ph"><img src="images/img-25.webp" alt="Beth's before and after, side view, four weeks apart"><span class="lbl b">Before</span><span class="lbl a">After</span></div>
+      <div class="txt">
+        <span class="stars" aria-label="5 stars">★★★★★</span>
+        <h3>Beth, 4 weeks in</h3>
+        <div class="stats">
+          <div><b>1.5kg</b><span>down</span></div>
+          <div><b>4.5cm</b><span>off her waist</span></div>
+          <div><b>4</b><span>weeks of hard work</span></div>
+        </div>
+        <blockquote>“My mindset again is feeling good and positive about the gym and I've really enjoyed the set of exercises as I feel they've allowed me to push myself.”</blockquote>
+        <p class="extra">“This group really have made things much easier to stick to and push through all the challenges that crop up!”</p>
+        <cite>Beth · Shape Up member</cite>
+      </div>
+    </article>
+  </div>
+  <div class="su-wrap su-tf-head">
+    <h3 class="su-videos-h">More member transformations</h3>
+    <div class="su-arrows">
+      <button class="su-arrow su-tf-arrow" data-dir="-1" aria-label="Previous transformations">‹</button>
+      <button class="su-arrow su-tf-arrow" data-dir="1" aria-label="Next transformations">›</button>
+    </div>
+  </div>
+  <div class="su-tf-track" id="suTfTrack" tabindex="0" aria-label="Member before and after photos">
+    <figure class="su-tf"><img src="images/img-26.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/img-27.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/img-28.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/img-31.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s02.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/img-34.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/img-35.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s03.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/img-37.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s04.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n02.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s05.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n04.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n05.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s06.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n06.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n07.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s07.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n09.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s08.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n10.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n11.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s09.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n12.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-n14.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s11.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s12.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+    <figure class="su-tf"><img src="images/tf-s13.webp" alt="Shape Up member before and after" loading="lazy"><span class="lbl b">Before</span><span class="lbl a">After</span></figure>
+  </div>
+  <div class="su-wrap">
+    <div class="su-reviews">
+      <figure class="su-review" style="margin:0"><span class="stars">★★★★★</span><blockquote>“The strongest I've ever been, the healthiest I've ever been and the most confident I've ever been. I don't dread Mondays now.”</blockquote><cite>Emily R · member 14 months</cite></figure>
+      <figure class="su-review" style="margin:0"><span class="stars">★★★★★</span><blockquote>“Total beginner, terrified of the weights section. Six weeks in I was squatting with a barbell. The demo videos did that.”</blockquote><cite>Jodie M · member 6 months</cite></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEET GABBY ===== -->
+<section class="su-gabby">
+  <div class="su-wrap su-gabby-grid">
+    <div class="su-gabby-ph">
+      <img src="images/img-40.webp" alt="Gabby, Level 3 personal trainer and nutrition coach">
+    </div>
+    <div>
+      <p class="su-eyebrow">Meet Gabby</p>
+      <h2 class="su-h2">I built this for<strong>women like me</strong></h2>
+      <p>I spent years training the way the internet told me to, hating it, and starting again every January. What changed it was a plan that progressed, food I didn't have to think about twice, and women around me who got it.</p>
+      <p>Shape Up is that, in an app. I write every plan, I'm in the community every day, and I go live every week. No guilt, no starting over after a weekend. Just training that adds up.</p>
+      <div class="su-creds">
+        <div><span class="ic" aria-hidden="true">🏆</span><b>Top</b><span>Qualified personal trainer &amp; nutrition coach</span></div>
+        <div><span class="ic" aria-hidden="true">✨</span><b>6 yrs</b><span>Coaching women in person and online</span></div>
+        <div><span class="ic" aria-hidden="true">👥</span><b>12,400</b><span>Women trained through Shape Up</span></div>
+      </div>
+      <a class="su-insta" href="https://www.instagram.com/gabbydawnallen/?hl=en" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="su-faq" id="faq">
+  <div class="su-wrap su-faq-grid">
+    <div class="su-faq-side">
+      <p class="su-eyebrow">FAQ</p>
+      <h2 class="su-h2">Everything<strong>you'd ask</strong></h2>
+      <p>Still unsure? Email <a href="mailto:support@shapeupwithgabby.co.uk">support@shapeupwithgabby.co.uk</a> and you'll hear back within a day.</p>
+      <a class="su-btn su-btn--yellow" href="#pricing">Claim the offer</a>
+      <small>Annual £119.99 a year · Quarterly £49.99 · ends 8am Wednesday</small>
+    </div>
+    <div>
+      <details open><summary><span class="n">01</span>How long is the Black Friday offer on?<span class="t">+</span></summary><p>Extended until 8am on Wednesday 2 December. When the timer hits zero, prices go back to normal.</p></details>
+      <details><summary><span class="n">02</span>How does the annual offer work?<span class="t">+</span></summary><p>It's the annual membership: a full year of Shape Up for £119.99, 60% less than paying £24.99 a month for 12 months. That works out at about 33p a day.</p></details>
+      <details><summary><span class="n">03</span>What exactly do I get with the membership?<span class="t">+</span></summary><p>Everything: all gym and home training plans, every class, nutrition guidance and meal ideas, the barcode scanner, calorie and macro tracking, habit and cycle trackers, the member community and the weekly live with Gabby. New content is added every month at no extra cost, and there is no higher tier to upgrade to.</p></details>
+      <details><summary><span class="n">04</span>Can I cancel whenever I want?<span class="t">+</span></summary><p>Yes. You can cancel in two taps inside the app, with no email or phone call needed.</p></details>
+      <details><summary><span class="n">05</span>I'm a complete beginner. Is this for me?<span class="t">+</span></summary><p>Yes. Every exercise has a demo video, sessions start from 20 minutes, and your suggested weights are based on what you actually lifted last week.</p></details>
+      <details><summary><span class="n">06</span>Do I need a gym membership?<span class="t">+</span></summary><p>No. Every plan comes with gym and home options, so you can train wherever suits you.</p></details>
+      <details><summary><span class="n">07</span>How much time do I need each week?<span class="t">+</span></summary><p>Plans run 3 to 5 days a week, with sessions from 20 minutes.</p></details>
+      <details><summary><span class="n">08</span>Do I still need a separate food tracking app?<span class="t">+</span></summary><p>No. The barcode scanner, full UK food database and calorie and macro tracking are all built into Shape Up.</p></details>
+      <details><summary><span class="n">09</span>Will the plans work around my cycle?<span class="t">+</span></summary><p>Yes. Shape Up has a built-in cycle tracker, so you can log your cycle right alongside your workouts, habits and nutrition. Energy, strength and recovery can change through the month, so on lower energy days you can lighten the weights, swap to a home session or pick a gentler class, then push harder on the days you feel strong. Your plan stays on track, you just adjust how you train to suit how you feel.</p></details>
+      <details><summary><span class="n">10</span>What if I get stuck or need help?<span class="t">+</span></summary><p>Ask in the member community, join Gabby's weekly live, or email support@shapeupwithgabby.co.uk and you'll hear back within a day.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LEAD MAGNET ===== -->
+<svg class="su-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:-1px"><path d="M0 40 C 300 -5, 700 0, 1050 45 S 1440 20, 1440 20 L1440 70 L0 70 Z" fill="#62BAF5"/></svg>
+<section class="su-lead bf-final">
+  <div class="su-wrap">
+    <p class="su-eyebrow">Black Friday ends soon</p>
+    <h2 class="su-h2">Don't miss<strong>60% off</strong></h2>
+    <p>£119.99 for the whole year until 8am on Wednesday. After that, it's gone.</p>
+    <div class="bf-timer" data-cd role="timer" aria-label="Time left on the Black Friday offer">
+  <div><b class="d">00</b><span>Days</span></div><i>:</i>
+  <div><b class="h">00</b><span>Hours</span></div><i>:</i>
+  <div><b class="m">00</b><span>Mins</span></div><i>:</i>
+  <div><b class="s">00</b><span>Secs</span></div>
+</div>
+    <div><a class="su-btn" href="#pricing">Join now</a></div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<svg class="su-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="background:#62BAF5;margin-bottom:-1px"><path d="M0 40 C 400 0, 900 10, 1440 30 L1440 70 L0 70 Z" fill="#FDE08D"/></svg>
+<footer class="su-footer">
+  <div class="su-wrap">
+    <div class="su-foot-grid">
+      <div>
+        <img src="images/img-01.webp" alt="Shape Up" style="height:26px;width:auto">
+        <p>Training, nutrition and a community of women, all in one app. Written and coached in the UK by Gabby.</p>
+        <div class="su-stores"><a href="#"><img src="images/img-41.webp" alt="Download on the App Store"></a><a href="#"><img src="images/img-42.webp" alt="Get it on Google Play"></a></div>
+      </div>
+      <div><h4>Membership</h4><ul><li><a href="#pricing">Pricing</a></li><li><a href="#programmes">What's inside</a></li><li><a href="https://join.shapeupwithgabby.co.uk/auth/login">Member login</a></li></ul></div>
+      <div><h4>Programmes</h4><ul><li><a href="#programmes">Island Body V2</a></li><li><a href="#programmes">Strength Is Power</a></li><li><a href="#programmes">HGS Summer Programme</a></li><li><a href="#programmes">Shred in 28</a></li><li><a href="#programmes">SAS: Strength &amp; Sustain</a></li><li><a href="#programmes">8 Week Glute Programme</a></li><li><a href="#programmes">Reset &amp; Shred</a></li></ul></div>
+      <div><h4>Help &amp; social</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="mailto:support@shapeupwithgabby.co.uk">Contact</a></li><li><a href="#results">Results</a></li><li><a href="https://www.instagram.com/gabbydawnallen/?hl=en" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+    </div>
+    <div class="su-bigmark"><img src="images/img-01.webp" alt=""></div>
+    <div class="su-legal">
+      <span>© 2026 Shape Up with Gabby. All rights reserved.</span>
+      <nav><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a><a href="#">Cookies</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('suBurger'),m=document.getElementById('suMenu');
+  b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false')})});
+  var tr=document.getElementById('suProgTrack'),arr=document.querySelectorAll('.su-arrow');
+  function upd(){arr[0].disabled=tr.scrollLeft<5;arr[1].disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-5}
+  arr.forEach(function(a){a.addEventListener('click',function(){var c=tr.querySelector('.su-pcard');tr.scrollBy({left:(c.offsetWidth+20)*a.dataset.dir})})});
+  tr.addEventListener('scroll',upd);window.addEventListener('resize',upd);upd();
+  var tf=document.getElementById('suTfTrack'),ta=document.querySelectorAll('.su-tf-arrow');
+  function tfu(){ta[0].disabled=tf.scrollLeft<5;ta[1].disabled=tf.scrollLeft+tf.clientWidth>=tf.scrollWidth-5}
+  ta.forEach(function(a){a.addEventListener('click',function(){tf.scrollBy({left:(tf.querySelector('.su-tf').offsetWidth+14)*a.dataset.dir})})});
+  tf.addEventListener('scroll',tfu);window.addEventListener('resize',tfu);tfu();
+  document.querySelectorAll('a[href="#pricing"]').forEach(function(a){a.addEventListener('click',function(e){
+    var s=document.getElementById('pricing');if(!s)return;e.preventDefault();
+    var h=document.querySelector('.su-nav'),off=(h?h.getBoundingClientRect().bottom:0)+16;
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:s.getBoundingClientRect().top+window.pageYOffset-off,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'','#pricing');
+  })});
+})();
+</script>
+<div class="bf-toast" id="bfToast" role="status" aria-live="polite"><span class="ic" aria-hidden="true"></span><div><b></b><small></small></div><button type="button" aria-label="Close">×</button></div>
+<div class="bf-buybar" id="bfBuy"><div><b>Annual · £119.99/yr</b><span>Ends in <span data-cd-text>--</span></span></div><a class="su-btn" href="#pricing">60% off</a></div>
+<script>
+(function(){
+  var END=new Date('2026-12-02T08:00:00Z').getTime();
+  function pad(n){return (n<10?'0':'')+n}
+  function tick(){
+    var ms=Math.max(0,END-Date.now()),s=Math.floor(ms/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;
+    document.querySelectorAll('[data-cd]').forEach(function(el){
+      el.querySelector('.d').textContent=pad(d);el.querySelector('.h').textContent=pad(h);el.querySelector('.m').textContent=pad(m);el.querySelector('.s').textContent=pad(x);
+      el.classList.toggle('ended',ms===0)});
+    document.querySelectorAll('[data-cd-text]').forEach(function(el){el.textContent=ms?(d+'d '+pad(h)+'h '+pad(m)+'m '+pad(x)+'s'):'Offer ended'});
+    if(!ms)clearInterval(iv);
+  }
+  var iv=setInterval(tick,1000);tick();
+  var bar=document.getElementById('bfBuy'),hero=document.getElementById('top'),pr=document.getElementById('pricing');
+  function bb(){var past=hero.getBoundingClientRect().bottom<0,r=pr.getBoundingClientRect(),inP=r.top<innerHeight&&r.bottom>0;bar.classList.toggle('show',past&&!inP)}
+  addEventListener('scroll',bb,{passive:true});bb();
+  // offer reminders (bottom left)
+  var T=document.getElementById('bfToast'),ti=0,closed=false;
+  function left(){var ms=Math.max(0,END-Date.now()),s=Math.floor(ms/1000);return Math.floor(s/86400)+'d '+Math.floor(s%86400/3600)+'h '+Math.floor(s%3600/60)+'m left'}
+  var MSG=[
+    ['🔥','Keep the price for life',function(){return 'Annual is £119.99 a year, was £299.88'}],
+    ['💪','Quarterly is £15 off',function(){return '£49.99 every 3 months, was £64.99'}],
+    ['⏰','Black Friday prices end 8am Wednesday',left]
+  ];
+  function show(){
+    if(closed)return; var r=pr.getBoundingClientRect(); if(r.top<innerHeight&&r.bottom>0){setTimeout(show,3000);return}
+    var m=MSG[ti++%MSG.length];T.querySelector('.ic').textContent=m[0];T.querySelector('b').textContent=m[1];T.querySelector('small').textContent=m[2]();
+    T.classList.add('show');setTimeout(function(){T.classList.remove('show');setTimeout(show,3500)},6500);
+  }
+  T.querySelector('button').addEventListener('click',function(){closed=true;T.classList.remove('show')});
+  setTimeout(show,800);
+})();
+</script>
+
+<div class="bf-trial" id="bfTrial" role="dialog" aria-labelledby="bfTrialTitle" aria-hidden="true">
+  <div class="bf-trial-in">
+    <div class="bf-trial-badge" aria-hidden="true"><b>7</b><span>days<br>free</span></div>
+    <div class="bf-trial-copy">
+      <p class="bf-trial-eyebrow">Black Friday</p>
+      <h3 id="bfTrialTitle">Not sure? <span class="nw">Try it free for 7&nbsp;days</span></h3>
+      <p class="sub">Every programme, challenge and meal plan, free for your first week.</p>
+    </div>
+    <a class="su-btn bf-shine" href="https://join.shapeupapp.co.uk/p/black-friday-shape-up-membership-7-day-free-tria/yearly">Start my free trial</a>
+  </div>
+  <button class="bf-trial-x" type="button" aria-label="Close">&times;</button>
+</div>
+<script>
+(function(){
+  var el=document.getElementById('bfTrial'); if(!el) return;
+  var KEY='su_trial_closed';
+  try{ if(sessionStorage.getItem(KEY)) return; }catch(e){}
+  function close(){ el.classList.remove('is-in'); el.setAttribute('aria-hidden','true'); document.body.classList.remove('bf-trial-open'); try{sessionStorage.setItem(KEY,'1');}catch(e){} }
+  el.querySelector('.bf-trial-x').addEventListener('click',close);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && el.classList.contains('is-in')) close(); });
+  setTimeout(function(){ el.classList.add('is-in'); el.setAttribute('aria-hidden','false'); document.body.classList.add('bf-trial-open'); },20000);
+})();
+</script>
+</body>
+</html>

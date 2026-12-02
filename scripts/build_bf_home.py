@@ -662,5 +662,5 @@ open('black-friday-sale.html', 'w').write(sale)
 # homepage: trial card in the checkout + the 20s trial pop-up
 _i = t2.rindex('</style>'); t2 = t2[:_i] + TRIAL_CSS + t2[_i:]
 _j = t2.rindex('</body>'); t2 = t2[:_j] + TRIAL_HTML + t2[_j:]
-open('index.html', 'w').write(t2)
-print('wrote index.html and black-friday-sale.html', len(t))
+open('scripts/bf-home-source.txt', 'w').write(t2)  # Black Friday homepage variant (no longer live); source for build_bf_trial.py
+print('wrote black-friday-sale.html', len(t))

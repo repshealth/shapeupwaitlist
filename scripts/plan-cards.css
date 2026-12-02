@@ -1,0 +1,63 @@
+:root{--bf-ink:#0d0d0d;--bf-ink2:#1a1a1a}
+.bf-plans{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;max-width:920px;margin:30px auto 0;text-align:left;align-items:stretch}
+.bf-plan{position:relative;background:var(--bf-ink2);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:30px 28px;display:flex;flex-direction:column}
+.bf-plan--main{background:var(--su-yellow);color:var(--bf-ink);border-color:var(--su-yellow);box-shadow:0 0 0 6px rgba(253,224,141,.15),0 30px 60px rgba(0,0,0,.4)}
+.bf-plan .flag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--bf-ink);color:var(--su-yellow);border:2px solid var(--su-yellow);border-radius:999px;padding:5px 14px;font-size:10.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+.bf-plan .term{font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;opacity:.75}
+.bf-plan h3{font-family:var(--su-head);text-transform:uppercase;font-size:30px;line-height:1;margin:6px 0 14px}
+.bf-plan .price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.bf-plan .price b{font-family:var(--su-head);font-size:64px;line-height:.9}
+.bf-plan .price s{font-size:20px;font-weight:600;opacity:.55}
+.bf-plan .price span{font-size:13px;font-weight:600}
+.bf-plan .save{display:inline-block;align-self:flex-start;margin:12px 0 16px;border-radius:999px;padding:6px 12px;font-size:11.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;background:var(--bf-ink);color:var(--su-yellow)}
+.bf-plan:not(.bf-plan--main) .save{background:rgba(253,224,141,.15);color:var(--su-yellow)}
+.bf-plan ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px;font-size:14px}
+.bf-plan li{display:flex;gap:10px;align-items:flex-start}
+.bf-plan li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--bf-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23FDE08D' stroke-width='3'/%3E%3C/svg%3E") center/12px no-repeat}
+.bf-plan:not(.bf-plan--main) li::before{background-color:rgba(255,255,255,.12)}
+.bf-plan .su-btn{margin-top:auto;width:100%}
+.bf-plan--main .su-btn{background:var(--bf-ink);color:#fff}
+.bf-plan:not(.bf-plan--main) .su-btn{background:#fff;color:var(--bf-ink)}
+.bf-plan small{display:block;text-align:center;margin-top:10px;font-size:11.5px;opacity:.7}
+@media (max-width:900px){
+  .bf-plans{grid-template-columns:1fr 1fr;gap:16px}
+  .bf-plan{padding:28px 22px}
+  .bf-plan .price b{font-size:50px}}
+@media (max-width:640px){
+  .bf-plans{grid-template-columns:1fr}
+  .bf-plan{padding:28px 20px}
+  .bf-plan .price b{font-size:54px}}
+@keyframes bfSpinBorder{to{--bf-a:360deg}}
+@keyframes bfFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@property --bf-a{syntax:'<angle>';inherits:false;initial-value:0deg}
+.bf-plans{align-items:center}
+.bf-plan{background:#fff;color:var(--su-ink);border:1px solid rgba(0,0,0,.1);box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.bf-plan:not(.bf-plan--main) .save{background:var(--su-blue-soft);color:var(--su-ink)}
+.bf-plan:not(.bf-plan--main) li::before{background-color:var(--su-blue)}
+.bf-plan:not(.bf-plan--main) .su-btn{background:var(--su-ink);color:#fff}
+.bf-plan small{color:var(--su-muted);opacity:1}
+/* the hero card: animated border, ribbon, gentle lift */
+.bf-plan--main{border:4px solid transparent;padding:38px 30px 30px;transform:scale(1.03);
+  background:linear-gradient(var(--su-yellow),var(--su-yellow)) padding-box,conic-gradient(from var(--bf-a),var(--su-blue),var(--su-ink),var(--su-yellow),var(--su-blue),var(--su-ink),var(--su-blue)) border-box;
+  animation:bfSpinBorder 4s linear infinite,bfFloat 5s ease-in-out infinite;
+  box-shadow:0 30px 60px rgba(98,186,245,.28),0 10px 24px rgba(0,0,0,.08)}
+.bf-plan--main .flag{background:var(--su-blue);color:#fff;border-color:#fff}
+.bf-plan--main .price b{animation:bfPulse 2.4s ease-in-out infinite;display:inline-block;transform-origin:left bottom}
+.bf-plan--main .save{background:var(--su-ink);color:var(--su-yellow)}
+.bf-ribbon{position:absolute;top:20px;right:-38px;transform:rotate(38deg);background:var(--su-ink);color:var(--su-yellow);font-family:var(--su-head);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:5px 40px;overflow:hidden}
+.bf-plan--main{overflow:visible}
+.bf-plan--main .bf-ribbon-wrap{position:absolute;inset:0;overflow:hidden;border-radius:24px;pointer-events:none}
+@media (max-width:900px){
+  .bf-plan--main{transform:none}}
+@media (prefers-reduced-motion:reduce){.bf-plan--main,.bf-plan--main .price b,.bf-excl,.bf-burst,.bf-shine::after,.bf-pill .dot{animation:none}}
+.bf-plan--main{background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--bf-a),var(--su-blue),var(--su-sky2),var(--su-blue-deep),var(--su-blue),var(--su-sky2),var(--su-blue)) border-box;color:var(--su-ink)}
+.bf-plan--main .save{background:var(--su-blue);color:#fff}
+.bf-ribbon{background:var(--su-blue);color:#fff}
+.bf-plan li::before{background-color:var(--su-blue)!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E")!important}
+.bf-plan--main .su-btn{background:var(--su-blue);color:#fff}
+.bf-plan:not(.bf-plan--main) .su-btn{background:#fff;color:var(--su-blue-deep);border:2px solid var(--su-blue)}
+@media (max-width:640px){.bf-plans{grid-template-columns:1fr}}
+/* homepage: three plans, annual first */
+.bf-plans{grid-template-columns:1.2fr 1fr 1fr;max-width:1140px}
+@media (max-width:1100px){.bf-plans{grid-template-columns:1fr 1fr;max-width:920px}.bf-plan--main{grid-column:1/-1}}
+@media (max-width:640px){.bf-plans{grid-template-columns:1fr}}
